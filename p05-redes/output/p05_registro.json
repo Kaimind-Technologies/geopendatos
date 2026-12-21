@@ -1,0 +1,459 @@
+{
+ "corte": "20261201",
+ "fuentes": {
+  "lacnic": "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-20261201",
+  "nro": "https://ftp.ripe.net/pub/stats/ripencc/nro-stats/20261201/nro-delegated-stats",
+  "lacnic_db": "https://ftp.lacnic.net/lacnic/dbase/lacnic.db.gz"
+ },
+ "R": {
+  "asn": 310,
+  "organizaciones": 300,
+  "por_estado_asn": {
+   "allocated": 310
+  },
+  "por_senal_registro": {
+   "allocated": 230,
+   "assigned": 25,
+   "sin_bloques": 55
+  }
+ },
+ "T_R_lacnic_vs_nro": {
+  "lacnic": 310,
+  "nro": 310,
+  "en_ambos": 310,
+  "solo_lacnic": [],
+  "solo_nro": [],
+  "diferencia": 0,
+  "tolerancia_asn": 3,
+  "dentro_de_tolerancia": true,
+  "detalle_diferencias": {}
+ },
+ "serie_registro": [
+  {
+   "anio": 2004,
+   "foto": "20040615",
+   "stock_ve": 43,
+   "por_pais": {
+    "AR": 145,
+    "BR": 227,
+    "CL": 82,
+    "CO": 60,
+    "EC": 14,
+    "PE": 15,
+    "VE": 43
+   }
+  },
+  {
+   "anio": 2005,
+   "foto": "20050615",
+   "stock_ve": 44,
+   "por_pais": {
+    "AR": 154,
+    "BR": 252,
+    "CL": 85,
+    "CO": 67,
+    "EC": 17,
+    "PE": 15,
+    "VE": 44
+   },
+   "nuevas_ve": 1,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2006,
+   "foto": "20060615",
+   "stock_ve": 47,
+   "por_pais": {
+    "AR": 170,
+    "BR": 299,
+    "CL": 83,
+    "CO": 75,
+    "EC": 21,
+    "PE": 16,
+    "VE": 47
+   },
+   "nuevas_ve": 4,
+   "salieron_ve": 1
+  },
+  {
+   "anio": 2007,
+   "foto": "20070615",
+   "stock_ve": 52,
+   "por_pais": {
+    "AR": 185,
+    "BR": 352,
+    "CL": 94,
+    "CO": 81,
+    "EC": 25,
+    "PE": 17,
+    "VE": 52
+   },
+   "nuevas_ve": 5,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2008,
+   "foto": "20080615",
+   "stock_ve": 55,
+   "por_pais": {
+    "AR": 203,
+    "BR": 514,
+    "CL": 106,
+    "CO": 86,
+    "EC": 30,
+    "PE": 17,
+    "VE": 55
+   },
+   "nuevas_ve": 3,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2009,
+   "foto": "20090615",
+   "stock_ve": 56,
+   "por_pais": {
+    "AR": 229,
+    "BR": 564,
+    "CL": 114,
+    "CO": 90,
+    "EC": 38,
+    "PE": 18,
+    "VE": 56
+   },
+   "nuevas_ve": 2,
+   "salieron_ve": 1
+  },
+  {
+   "anio": 2010,
+   "foto": "20100615",
+   "stock_ve": 56,
+   "por_pais": {
+    "AR": 253,
+    "BR": 1020,
+    "CL": 129,
+    "CO": 95,
+    "EC": 42,
+    "PE": 20,
+    "VE": 56
+   },
+   "nuevas_ve": 1,
+   "salieron_ve": 1
+  },
+  {
+   "anio": 2011,
+   "foto": "20110615",
+   "stock_ve": 59,
+   "por_pais": {
+    "AR": 291,
+    "BR": 1376,
+    "CL": 141,
+    "CO": 95,
+    "EC": 45,
+    "PE": 21,
+    "VE": 59
+   },
+   "nuevas_ve": 3,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2012,
+   "foto": "20120615",
+   "stock_ve": 63,
+   "por_pais": {
+    "AR": 341,
+    "BR": 1735,
+    "CL": 150,
+    "CO": 101,
+    "EC": 51,
+    "PE": 25,
+    "VE": 63
+   },
+   "nuevas_ve": 4,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2013,
+   "foto": "20130615",
+   "stock_ve": 69,
+   "por_pais": {
+    "AR": 382,
+    "BR": 2045,
+    "CL": 164,
+    "CO": 107,
+    "EC": 57,
+    "PE": 28,
+    "VE": 69
+   },
+   "nuevas_ve": 6,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2014,
+   "foto": "20140615",
+   "stock_ve": 70,
+   "por_pais": {
+    "AR": 427,
+    "BR": 2612,
+    "CL": 172,
+    "CO": 121,
+    "EC": 62,
+    "PE": 33,
+    "VE": 70
+   },
+   "nuevas_ve": 3,
+   "salieron_ve": 2
+  },
+  {
+   "anio": 2015,
+   "foto": "20150615",
+   "stock_ve": 76,
+   "por_pais": {
+    "AR": 484,
+    "BR": 3334,
+    "CL": 189,
+    "CO": 134,
+    "EC": 64,
+    "PE": 37,
+    "VE": 76
+   },
+   "nuevas_ve": 6,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2016,
+   "foto": "20160615",
+   "stock_ve": 79,
+   "por_pais": {
+    "AR": 581,
+    "BR": 4009,
+    "CL": 210,
+    "CO": 148,
+    "EC": 68,
+    "PE": 37,
+    "VE": 79
+   },
+   "nuevas_ve": 3,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2017,
+   "foto": "20170615",
+   "stock_ve": 85,
+   "por_pais": {
+    "AR": 709,
+    "BR": 4813,
+    "CL": 239,
+    "CO": 164,
+    "EC": 84,
+    "PE": 44,
+    "VE": 85
+   },
+   "nuevas_ve": 7,
+   "salieron_ve": 1
+  },
+  {
+   "anio": 2018,
+   "foto": "20180615",
+   "stock_ve": 88,
+   "por_pais": {
+    "AR": 877,
+    "BR": 5774,
+    "CL": 274,
+    "CO": 178,
+    "EC": 104,
+    "PE": 52,
+    "VE": 88
+   },
+   "nuevas_ve": 3,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2019,
+   "foto": "20190615",
+   "stock_ve": 103,
+   "por_pais": {
+    "AR": 994,
+    "BR": 6693,
+    "CL": 320,
+    "CO": 214,
+    "EC": 119,
+    "PE": 64,
+    "VE": 103
+   },
+   "nuevas_ve": 15,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2020,
+   "foto": "20200615",
+   "stock_ve": 134,
+   "por_pais": {
+    "AR": 1100,
+    "BR": 7863,
+    "CL": 341,
+    "CO": 256,
+    "EC": 149,
+    "PE": 91,
+    "VE": 134
+   },
+   "nuevas_ve": 31,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2021,
+   "foto": "20210615",
+   "stock_ve": 147,
+   "por_pais": {
+    "AR": 1163,
+    "BR": 8703,
+    "CL": 372,
+    "CO": 293,
+    "EC": 168,
+    "PE": 113,
+    "VE": 147
+   },
+   "nuevas_ve": 17,
+   "salieron_ve": 4
+  },
+  {
+   "anio": 2022,
+   "foto": "20220615",
+   "stock_ve": 164,
+   "por_pais": {
+    "AR": 1212,
+    "BR": 8926,
+    "CL": 385,
+    "CO": 338,
+    "EC": 191,
+    "PE": 128,
+    "VE": 164
+   },
+   "nuevas_ve": 17,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2023,
+   "foto": "20230615",
+   "stock_ve": 189,
+   "por_pais": {
+    "AR": 1244,
+    "BR": 8943,
+    "CL": 391,
+    "CO": 399,
+    "EC": 213,
+    "PE": 153,
+    "VE": 189
+   },
+   "nuevas_ve": 25,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2024,
+   "foto": "20240615",
+   "stock_ve": 218,
+   "por_pais": {
+    "AR": 1265,
+    "BR": 8953,
+    "CL": 407,
+    "CO": 464,
+    "EC": 237,
+    "PE": 187,
+    "VE": 218
+   },
+   "nuevas_ve": 29,
+   "salieron_ve": 0
+  },
+  {
+   "anio": 2025,
+   "foto": "20250615",
+   "stock_ve": 250,
+   "por_pais": {
+    "AR": 1304,
+    "BR": 9010,
+    "CL": 425,
+    "CO": 506,
+    "EC": 256,
+    "PE": 224,
+    "VE": 250
+   },
+   "nuevas_ve": 35,
+   "salieron_ve": 3
+  },
+  {
+   "anio": 2026,
+   "foto": "20260615",
+   "stock_ve": 284,
+   "por_pais": {
+    "AR": 1337,
+    "BR": 9079,
+    "CL": 446,
+    "CO": 582,
+    "EC": 281,
+    "PE": 258,
+    "VE": 284
+   },
+   "nuevas_ve": 35,
+   "salieron_ve": 1
+  }
+ ],
+ "sesgo_supervivencia": {
+  "asn_vistos_alguna_vez_2004_2026": 324,
+  "vigentes_al_corte": 310,
+  "ya_no_figuran": 14,
+  "asignaciones_por_anio_segun_archivo_de_hoy": {
+   "1994": 4,
+   "1995": 4,
+   "1996": 2,
+   "1997": 8,
+   "1998": 2,
+   "1999": 3,
+   "2000": 5,
+   "2001": 7,
+   "2002": 2,
+   "2003": 2,
+   "2005": 3,
+   "2006": 4,
+   "2007": 5,
+   "2008": 3,
+   "2009": 1,
+   "2010": 2,
+   "2011": 3,
+   "2012": 2,
+   "2013": 2,
+   "2014": 5,
+   "2015": 4,
+   "2016": 5,
+   "2017": 3,
+   "2018": 7,
+   "2019": 31,
+   "2020": 16,
+   "2021": 15,
+   "2022": 24,
+   "2023": 22,
+   "2024": 37,
+   "2025": 31,
+   "2026": 46
+  }
+ },
+ "regional_R_nro": {
+  "AR": 1364,
+  "BR": 9191,
+  "CL": 458,
+  "CO": 623,
+  "EC": 299,
+  "PE": 273,
+  "VE": 310
+ },
+ "ciudad_lacnic_db": {
+  "asn_ve_con_ciudad": 290,
+  "asn_ve": 310,
+  "pct_sin_ciudad": 6.5
+ },
+ "remarks_lacnic_db": {
+  "lineas": 710,
+  "usados": false,
+  "nota": "se revisan en data/p05/registro/remarks_revision.json; no se usan"
+ },
+ "asn_ve_alguna_vez": 324,
+ "asn_region_alguna_vez": 14524
+}

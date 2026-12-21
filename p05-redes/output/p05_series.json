@@ -1,0 +1,412 @@
+{
+ "corte": "2026-12-01",
+ "anual": {
+  "nota": "Foto del 15 de junio de cada año. 'visibles' usa solo rrc00 y route-views2 (los únicos con datos desde 2004), así que es menor que V al corte (10 colectores).",
+  "valores": [
+   {
+    "anio": 2004,
+    "registradas": 43,
+    "nuevas": null,
+    "salieron": null,
+    "visibles": 18,
+    "pct_visibles_con_ipv6": 0.0,
+    "espacio_ipv4_cr1_pct": 39.35,
+    "espacio_ipv4_cr4_pct": 90.3
+   },
+   {
+    "anio": 2005,
+    "registradas": 44,
+    "nuevas": 1,
+    "salieron": 0,
+    "visibles": 20,
+    "pct_visibles_con_ipv6": 5.0,
+    "espacio_ipv4_cr1_pct": 45.31,
+    "espacio_ipv4_cr4_pct": 87.42
+   },
+   {
+    "anio": 2006,
+    "registradas": 47,
+    "nuevas": 4,
+    "salieron": 1,
+    "visibles": 21,
+    "pct_visibles_con_ipv6": null,
+    "espacio_ipv4_cr1_pct": 52.53,
+    "espacio_ipv4_cr4_pct": 87.62
+   },
+   {
+    "anio": 2007,
+    "registradas": 52,
+    "nuevas": 5,
+    "salieron": 0,
+    "visibles": 24,
+    "pct_visibles_con_ipv6": 8.3,
+    "espacio_ipv4_cr1_pct": 64.99,
+    "espacio_ipv4_cr4_pct": 87.59
+   },
+   {
+    "anio": 2008,
+    "registradas": 55,
+    "nuevas": 3,
+    "salieron": 0,
+    "visibles": 28,
+    "pct_visibles_con_ipv6": 28.6,
+    "espacio_ipv4_cr1_pct": 64.08,
+    "espacio_ipv4_cr4_pct": 83.67
+   },
+   {
+    "anio": 2009,
+    "registradas": 56,
+    "nuevas": 2,
+    "salieron": 1,
+    "visibles": 29,
+    "pct_visibles_con_ipv6": 13.8,
+    "espacio_ipv4_cr1_pct": 71.55,
+    "espacio_ipv4_cr4_pct": 86.25
+   },
+   {
+    "anio": 2010,
+    "registradas": 56,
+    "nuevas": 1,
+    "salieron": 1,
+    "visibles": 30,
+    "pct_visibles_con_ipv6": 13.3,
+    "espacio_ipv4_cr1_pct": 70.52,
+    "espacio_ipv4_cr4_pct": 87.18
+   },
+   {
+    "anio": 2011,
+    "registradas": 59,
+    "nuevas": 3,
+    "salieron": 0,
+    "visibles": 33,
+    "pct_visibles_con_ipv6": 21.2,
+    "espacio_ipv4_cr1_pct": 64.02,
+    "espacio_ipv4_cr4_pct": 85.21
+   },
+   {
+    "anio": 2012,
+    "registradas": 63,
+    "nuevas": 4,
+    "salieron": 0,
+    "visibles": 37,
+    "pct_visibles_con_ipv6": 24.3,
+    "espacio_ipv4_cr1_pct": 60.94,
+    "espacio_ipv4_cr4_pct": 84.34
+   },
+   {
+    "anio": 2013,
+    "registradas": 69,
+    "nuevas": 6,
+    "salieron": 0,
+    "visibles": 40,
+    "pct_visibles_con_ipv6": 35.0,
+    "espacio_ipv4_cr1_pct": 52.53,
+    "espacio_ipv4_cr4_pct": 83.54
+   },
+   {
+    "anio": 2014,
+    "registradas": 70,
+    "nuevas": 3,
+    "salieron": 2,
+    "visibles": 38,
+    "pct_visibles_con_ipv6": 36.8,
+    "espacio_ipv4_cr1_pct": 48.89,
+    "espacio_ipv4_cr4_pct": 85.66
+   },
+   {
+    "anio": 2015,
+    "registradas": 76,
+    "nuevas": 6,
+    "salieron": 0,
+    "visibles": 45,
+    "pct_visibles_con_ipv6": 37.8,
+    "espacio_ipv4_cr1_pct": 46.99,
+    "espacio_ipv4_cr4_pct": 85.22
+   },
+   {
+    "anio": 2016,
+    "registradas": 79,
+    "nuevas": 3,
+    "salieron": 0,
+    "visibles": 51,
+    "pct_visibles_con_ipv6": 41.2,
+    "espacio_ipv4_cr1_pct": 46.79,
+    "espacio_ipv4_cr4_pct": 85.0
+   },
+   {
+    "anio": 2017,
+    "registradas": 85,
+    "nuevas": 7,
+    "salieron": 1,
+    "visibles": 53,
+    "pct_visibles_con_ipv6": 39.6,
+    "espacio_ipv4_cr1_pct": 57.27,
+    "espacio_ipv4_cr4_pct": 83.51
+   },
+   {
+    "anio": 2018,
+    "registradas": 88,
+    "nuevas": 3,
+    "salieron": 0,
+    "visibles": 56,
+    "pct_visibles_con_ipv6": 41.1,
+    "espacio_ipv4_cr1_pct": 57.5,
+    "espacio_ipv4_cr4_pct": 81.97
+   },
+   {
+    "anio": 2019,
+    "registradas": 103,
+    "nuevas": 15,
+    "salieron": 0,
+    "visibles": 59,
+    "pct_visibles_con_ipv6": 30.5,
+    "espacio_ipv4_cr1_pct": 56.77,
+    "espacio_ipv4_cr4_pct": 83.83
+   },
+   {
+    "anio": 2020,
+    "registradas": 134,
+    "nuevas": 31,
+    "salieron": 0,
+    "visibles": 87,
+    "pct_visibles_con_ipv6": 25.3,
+    "espacio_ipv4_cr1_pct": 56.07,
+    "espacio_ipv4_cr4_pct": 83.03
+   },
+   {
+    "anio": 2021,
+    "registradas": 147,
+    "nuevas": 17,
+    "salieron": 4,
+    "visibles": 105,
+    "pct_visibles_con_ipv6": 28.6,
+    "espacio_ipv4_cr1_pct": 53.91,
+    "espacio_ipv4_cr4_pct": 82.76
+   },
+   {
+    "anio": 2022,
+    "registradas": 164,
+    "nuevas": 17,
+    "salieron": 0,
+    "visibles": 114,
+    "pct_visibles_con_ipv6": 35.1,
+    "espacio_ipv4_cr1_pct": 53.1,
+    "espacio_ipv4_cr4_pct": 80.78
+   },
+   {
+    "anio": 2023,
+    "registradas": 189,
+    "nuevas": 25,
+    "salieron": 0,
+    "visibles": 132,
+    "pct_visibles_con_ipv6": 41.7,
+    "espacio_ipv4_cr1_pct": 51.29,
+    "espacio_ipv4_cr4_pct": 77.82
+   },
+   {
+    "anio": 2024,
+    "registradas": 218,
+    "nuevas": 29,
+    "salieron": 0,
+    "visibles": 156,
+    "pct_visibles_con_ipv6": 47.4,
+    "espacio_ipv4_cr1_pct": 37.53,
+    "espacio_ipv4_cr4_pct": 78.01
+   },
+   {
+    "anio": 2025,
+    "registradas": 250,
+    "nuevas": 35,
+    "salieron": 3,
+    "visibles": 177,
+    "pct_visibles_con_ipv6": 55.4,
+    "espacio_ipv4_cr1_pct": 37.32,
+    "espacio_ipv4_cr4_pct": 77.91
+   },
+   {
+    "anio": 2026,
+    "registradas": 284,
+    "nuevas": 35,
+    "salieron": 1,
+    "visibles": 197,
+    "pct_visibles_con_ipv6": 61.9,
+    "espacio_ipv4_cr1_pct": 37.84,
+    "espacio_ipv4_cr4_pct": 77.19
+   }
+  ]
+ },
+ "asignaciones_por_anio_redes_vigentes": {
+  "1994": 4,
+  "1995": 4,
+  "1996": 2,
+  "1997": 8,
+  "1998": 2,
+  "1999": 3,
+  "2000": 5,
+  "2001": 7,
+  "2002": 2,
+  "2003": 2,
+  "2005": 3,
+  "2006": 4,
+  "2007": 5,
+  "2008": 3,
+  "2009": 1,
+  "2010": 2,
+  "2011": 3,
+  "2012": 2,
+  "2013": 2,
+  "2014": 5,
+  "2015": 4,
+  "2016": 5,
+  "2017": 3,
+  "2018": 7,
+  "2019": 31,
+  "2020": 16,
+  "2021": 15,
+  "2022": 24,
+  "2023": 22,
+  "2024": 37,
+  "2025": 31,
+  "2026": 46
+ },
+ "nacidas_desde_2019_lista_vigentes": 222,
+ "ventana_diaria": {
+  "dias": {
+   "20261102": 209,
+   "20261104": 212,
+   "20261105": 213,
+   "20261106": 211,
+   "20261107": 212,
+   "20261108": 213,
+   "20261109": 213,
+   "20261110": 213,
+   "20261111": 207,
+   "20261112": 215,
+   "20261113": 210,
+   "20261114": 212,
+   "20261115": 214,
+   "20261116": 214,
+   "20261117": 216,
+   "20261118": 218,
+   "20261119": 218,
+   "20261120": 217,
+   "20261121": 214,
+   "20261122": 215,
+   "20261123": 216,
+   "20261124": 215,
+   "20261125": 216,
+   "20261126": 215,
+   "20261127": 217,
+   "20261128": 217,
+   "20261129": 217,
+   "20261130": 218,
+   "20261201": 217
+  },
+  "faltantes": {
+   "20261103": [
+    "route-views.flix"
+   ]
+  },
+  "nota": "4 colectores; el 3-nov falta route-views.flix (hueco de origen)"
+ },
+ "region_2026": {
+  "VE": {
+   "R_nro": 310,
+   "poblacion_wpp_2026": 28633711,
+   "R_por_millon_wpp": 10.83,
+   "V": 217,
+   "V_por_millon_wpp": 7.58,
+   "poblacion_ine_2026_interpolada": 34772892,
+   "poblacion_ine_2025": 34446036,
+   "R_por_millon_rango": [
+    8.91,
+    10.83
+   ],
+   "R_por_millon_ine_2025": 9.0,
+   "V_por_millon_rango": [
+    6.24,
+    7.58
+   ]
+  },
+  "CO": {
+   "R_nro": 623,
+   "poblacion_wpp_2026": 53936226,
+   "R_por_millon_wpp": 11.55,
+   "V": 436,
+   "V_por_millon_wpp": 8.08
+  },
+  "PE": {
+   "R_nro": 273,
+   "poblacion_wpp_2026": 34922148,
+   "R_por_millon_wpp": 7.82,
+   "V": 194,
+   "V_por_millon_wpp": 5.56
+  },
+  "EC": {
+   "R_nro": 299,
+   "poblacion_wpp_2026": 18444506,
+   "R_por_millon_wpp": 16.21,
+   "V": 244,
+   "V_por_millon_wpp": 13.23
+  },
+  "CL": {
+   "R_nro": 458,
+   "poblacion_wpp_2026": 19945850,
+   "R_por_millon_wpp": 22.96,
+   "V": 322,
+   "V_por_millon_wpp": 16.14
+  },
+  "AR": {
+   "R_nro": 1364,
+   "poblacion_wpp_2026": 46003734,
+   "R_por_millon_wpp": 29.65,
+   "V": 1085,
+   "V_por_millon_wpp": 23.59
+  },
+  "BR": {
+   "R_nro": 9191,
+   "poblacion_wpp_2026": 213562666,
+   "R_por_millon_wpp": 43.04,
+   "V": 8771,
+   "V_por_millon_wpp": 41.07
+  }
+ },
+ "ipv6_region_2026": {
+  "AR": {
+   "V": 1085,
+   "V_con_ipv6": 415,
+   "pct": 38.2
+  },
+  "BR": {
+   "V": 8771,
+   "V_con_ipv6": 7627,
+   "pct": 87.0
+  },
+  "CL": {
+   "V": 322,
+   "V_con_ipv6": 122,
+   "pct": 37.9
+  },
+  "CO": {
+   "V": 436,
+   "V_con_ipv6": 327,
+   "pct": 75.0
+  },
+  "EC": {
+   "V": 244,
+   "V_con_ipv6": 184,
+   "pct": 75.4
+  },
+  "PE": {
+   "V": 194,
+   "V_con_ipv6": 151,
+   "pct": 77.8
+  },
+  "VE": {
+   "V": 217,
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "nota": "region.parquet no trae prefijos: no se filtran bogons por prefijo (diferencia mínima frente a VE)."
+ }
+}

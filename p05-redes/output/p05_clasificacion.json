@@ -1,0 +1,86 @@
+{
+ "R": 310,
+ "V": 217,
+ "por_senal_registro": {
+  "sin_bloques": 55,
+  "allocated": 230,
+  "assigned": 25
+ },
+ "por_senal_registro_V": {
+  "sin_bloques": 16,
+  "allocated": 183,
+  "assigned": 18
+ },
+ "con_asn_ve_aguas_abajo": 45,
+ "heuristica": {
+  "regla": "presta internet a terceros si allocated o si tiene ASN venezolanos aguas abajo",
+  "R_positivos": 232,
+  "pct_R": 74.8,
+  "V_positivos": 185,
+  "pct_V": 85.3
+ },
+ "cruce_senal_x_aguas_abajo": {
+  "allocated|sin_clientes": 187,
+  "allocated|con_clientes": 43,
+  "assigned|sin_clientes": 24,
+  "assigned|con_clientes": 1,
+  "sin_bloques|sin_clientes": 54,
+  "sin_bloques|con_clientes": 1
+ },
+ "terciles_espacio_v4_24": {
+  "T1": [
+   0,
+   2
+  ],
+  "T2": [
+   2,
+   6
+  ],
+  "T3": [
+   6,
+   9952
+  ]
+ },
+ "semaforo": "amarillo (provisional hasta que vuelva la codificación de dos personas)",
+ "muestra": {
+  "n": 69,
+  "por_estrato": {
+   "allocated|T1": {
+    "N": 55,
+    "n": 9
+   },
+   "allocated|T2": {
+    "N": 66,
+    "n": 9
+   },
+   "allocated|T3": {
+    "N": 62,
+    "n": 9
+   },
+   "allocated|no_visible": {
+    "N": 47,
+    "n": 9
+   },
+   "otro|T1": {
+    "N": 18,
+    "n": 9
+   },
+   "otro|T2": {
+    "N": 6,
+    "n": 6
+   },
+   "otro|T3": {
+    "N": 10,
+    "n": 9
+   },
+   "otro|no_visible": {
+    "N": 46,
+    "n": 9
+   }
+  },
+  "estratos_incompletos": [
+   "otro|T2"
+  ],
+  "semilla": 2026
+ }
+}

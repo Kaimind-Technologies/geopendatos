@@ -1,0 +1,23 @@
+{
+ "redes_registradas": 310,
+ "dibujadas": 279,
+ "sin_ciudad": 20,
+ "ciudad_sin_lugar_en_geonames": {
+  "Bolivariano De Miranda": 1,
+  "La Morita": 1,
+  "Miranda": 3,
+  "Pueblo Nuevo": 1,
+  "San Carlos": 1,
+  "San Francisco": 1,
+  "Santa Fe": 1,
+  "Santa Rita": 1,
+  "Santa Teresa": 1
+ },
+ "por_grupo": {
+  "antes_de_2019": 68,
+  "desde_2019": 128,
+  "desde_2019_ipv4_solo_registrado_fuera": 83
+ },
+ "ciudades": 78,
+ "nota": "La posición dentro de cada ciudad es una espiral fija para separar los puntos; no significa nada. Sede declarada, no cobertura. Coordenadas: GeoNames (CC BY 4.0)."
+}

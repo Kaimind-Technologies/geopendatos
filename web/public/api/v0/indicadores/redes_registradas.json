@@ -1,0 +1,36 @@
+{
+  "id": "redes_registradas",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Redes propias (ASN) registradas en Venezuela",
+    "en": "Own networks (ASNs) registered in Venezuela"
+  },
+  "valor": 310,
+  "rango": null,
+  "unidad": "ASN",
+  "escala": null,
+  "periodo": "corte: 1 de diciembre de 2026",
+  "estado": "verificada",
+  "nota": {
+    "es": "Una red no es una empresa: hay bancos, universidades y organismos. Sin nombres de organizaciones.",
+    "en": "A network is not a company: there are banks, universities and agencies. No organisation names."
+  },
+  "fuentes": [
+    "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026",
+    "NRO, consolidado nro-delegated-stats de los cinco registros regionales (se arma con los archivos de los registros)"
+  ],
+  "metodo": {
+    "es": "Sistemas autónomos con país VE en el archivo de LACNIC del corte. Un ASN es una red con número propio que anuncia sus direcciones al resto de internet por BGP.",
+    "en": "Autonomous systems with country VE in LACNIC's file on the snapshot date. An ASN is a network with its own number that announces its addresses to the rest of the internet via BGP."
+  },
+  "pruebas": [
+    "LACNIC (310) = NRO (310); la NRO se arma con los archivos de los registros: es consistencia, no independencia"
+  ],
+  "licencia": "ccby_redes",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.redes_registradas",
+    "p05-redes/output/p05_registro.json#R",
+    "p05-redes/output/p05_registro.json#T_R_lacnic_vs_nro"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "redes_activas_30_dias",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Redes visibles en el 90% de los días de un mes",
+    "en": "Networks visible on 90% of days in a month"
+  },
+  "valor": 206,
+  "rango": [
+    195,
+    218
+  ],
+  "unidad": "ASN",
+  "escala": null,
+  "periodo": "2 nov - 1 dic 2026",
+  "estado": "con_advertencia",
+  "nota": {
+    "es": "Depende de cuántos días se exige: entre 195 (todos) y 218 (la mitad). Se publica el rango.",
+    "en": "Depends on how many days are required: from 195 (all) to 218 (half). The range is published."
+  },
+  "fuentes": [
+    "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+    "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+    "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+  ],
+  "metodo": {
+    "es": "Visibles (mismo criterio) en al menos el 90% de los días completos entre el 2 de noviembre y el 1 de diciembre de 2026, con 4 colectores.",
+    "en": "Visible (same criterion) on at least 90% of complete days between 2 November and 1 December 2026, with 4 collectors."
+  },
+  "pruebas": [
+    "Visibles en ≥ 90% de 29 días; RIS 206 y RouteViews 207; depende de cuántos días se exige",
+    "IC del 95%: 206,0-207,0"
+  ],
+  "licencia": "ccby_redes",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.redes_activas_30_dias",
+    "p05-redes/output/p05_visibilidad.json#ventana"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

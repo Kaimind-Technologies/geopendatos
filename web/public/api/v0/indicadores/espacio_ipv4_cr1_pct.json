@@ -1,0 +1,40 @@
+{
+  "id": "espacio_ipv4_cr1_pct",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Espacio IPv4 anunciado por la red más grande",
+    "en": "IPv4 space announced by the largest network"
+  },
+  "valor": 38.35,
+  "rango": [
+    38.33,
+    38.35
+  ],
+  "unidad": "% del espacio IPv4 anunciado",
+  "escala": null,
+  "periodo": "corte: 1 de diciembre de 2026",
+  "estado": "verificada",
+  "nota": {
+    "es": "Direcciones IP no son clientes (CGNAT): es espacio anunciado, no participación.",
+    "en": "IP addresses are not customers (CGNAT): this is announced space, not share."
+  },
+  "fuentes": [
+    "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+    "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+    "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+  ],
+  "metodo": {
+    "es": "Bloques /24 equivalentes, sin doble conteo: cada dirección se atribuye al origen del prefijo más específico que la cubre.",
+    "en": "/24 equivalents, without double counting: each address goes to the origin of the most specific prefix covering it."
+  },
+  "pruebas": [
+    "Rejilla k × θ y bootstrap de pares",
+    "IC del 95%: 38,34-38,35"
+  ],
+  "licencia": "ccby_redes",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.espacio_ipv4_cr1_pct",
+    "p05-redes/output/p05_concentracion.json"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

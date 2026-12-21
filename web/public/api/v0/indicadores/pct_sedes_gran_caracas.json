@@ -1,0 +1,36 @@
+{
+  "id": "pct_sedes_gran_caracas",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Redes visibles con sede registrada en Gran Caracas",
+    "en": "Visible networks headquartered in Greater Caracas"
+  },
+  "valor": 38.7,
+  "rango": null,
+  "unidad": "% de las redes visibles",
+  "escala": null,
+  "periodo": "corte: 1 de diciembre de 2026",
+  "estado": "verificada",
+  "nota": {
+    "es": "Sede registrada, no cobertura.",
+    "en": "Registered headquarters, not coverage."
+  },
+  "fuentes": [
+    "LACNIC, archivo de geolocalización lacnic.db (política LAC-2018-3): ciudad declarada de cada ASN",
+    "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+    "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)"
+  ],
+  "metodo": {
+    "es": "Ciudad declarada de cada ASN en lacnic.db, asignada a su estado. Distrito Capital y Miranda van juntos.",
+    "en": "Declared city of each ASN in lacnic.db, assigned to its state. Distrito Capital and Miranda are combined."
+  },
+  "pruebas": [
+    "Ciudad vacía o ambigua: 9.7% de R (límite 20%)"
+  ],
+  "licencia": "ccby_redes",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.pct_sedes_gran_caracas",
+    "p05-redes/output/p05_territorio.json"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

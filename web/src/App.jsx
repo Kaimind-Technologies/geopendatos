@@ -3,6 +3,7 @@ import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Problem from "./components/Problem";
 import Progress from "./components/Progress";
+import Redes from "./components/Redes";
 import Mission from "./components/Mission";
 import Method from "./components/Method";
 import Roadmap from "./components/Roadmap";
@@ -19,6 +20,7 @@ export default function App({ lang }) {
         <Hero />
         <Problem />
         <Progress />
+        <Redes />
         <Mission />
         <Method />
         <Discarded />

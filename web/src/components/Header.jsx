@@ -9,6 +9,7 @@ export default function Header() {
   const nav = [
     [t.problema.id, t.nav.problema],
     [t.avances.id, t.nav.avances],
+    [t.redes.id, t.nav.redes],
     [t.mision.id, t.nav.mision],
     [t.metodo.id, t.nav.metodo],
     [t.api.id, t.nav.api],

@@ -1,0 +1,93 @@
+ciudad_normalizada,estado,nota
+CARACAS,Distrito Capital|Miranda,Puede ser el Distrito Capital o municipios de Miranda (Chacao; Baruta; Sucre): se analiza la unidad Distrito Capital + Miranda (PLAN Q8)
+CARAAS,Distrito Capital|Miranda,tipeo de Caracas
+CARACAR,Distrito Capital|Miranda,tipeo de Caracas
+CARACSAS,Distrito Capital|Miranda,tipeo de Caracas
+MARACAIBO,Zulia,
+VALENCIA,Carabobo,
+BARQUISIMETO,Lara,
+MARACAY,Aragua,
+MERIDA,Mérida,
+TURMERO,Aragua,
+VALERA,Trujillo,
+BARCELONA,Anzoátegui,
+BARINAS,Barinas,
+GUATIRE,Miranda,
+LA VICTORIA,Aragua,
+MATURIN,Monagas,
+MIRANDA,ambiguo,Nombre de estado y de municipios en Zulia; Carabobo y Falcón
+BOLIVARIANO DE MIRANDA,Miranda,nombre oficial del estado
+CUA,Miranda,
+EL DORADO,Bolívar,
+EL PINAL,Táchira,
+EL TIGRE,Anzoátegui,
+OJEDA,Zulia,Ciudad Ojeda
+PUNTO FIJO,Falcón,
+SAN CRISTOBAL,Táchira,
+ACARIGUA,Portuguesa,
+ARAURE,Portuguesa,
+BEJUMA,Carabobo,
+BIRUACA,Apure,
+CAGUA,Aragua,
+CHARALLAVE,Miranda,
+CIUDAD BOLIVAR,Bolívar,
+CIUDAD BOLIVIA,Barinas,
+CORO,Falcón,
+CUAMANA,Sucre,tipeo de Cumaná (no existe otra localidad con ese nombre)
+CUMANA,Sucre,
+CABIMAS,Zulia,
+CABUDARE,Lara,
+CARRASQUERO,Zulia,
+CARUPANO,Sucre,
+EL HATILLO,Miranda,
+EL TOCUYO,Lara,
+EL VIGIA,Mérida,
+GUANARE,Portuguesa,
+GUASDUALITO,Apure,
+GUACARA,Carabobo,
+GUARENAS,Miranda,
+GUAYANA,Bolívar,Ciudad Guayana
+GUIGUE,Carabobo,
+LA ASUNCION,Nueva Esparta,
+LA GRITA,Táchira,
+LA MORITA,ambiguo,Localidades con ese nombre en Aragua y Táchira
+LA FRIA,Táchira,
+LA SIERRITA,Zulia,
+LOS PUERTOS DE ALTAGRACIA,Zulia,
+MAIQUETIA,La Guaira,
+MENE GRANDE,Zulia,
+OCUMARE DEL TUY,Miranda,
+PAMPANITO,Trujillo,
+PUEBLO NUEVO EL CHIVO,Zulia,
+PUERTO ORDAZ,Bolívar,
+PALO NEGRO,Aragua,
+PARIAGUAN,Anzoátegui,
+PORLAMAR,Nueva Esparta,
+PUEBLO NUEVO,ambiguo,Localidades con ese nombre en varios estados (Falcón; Zulia; Nueva Esparta)
+PUERTO CABELLO,Carabobo,
+PUERTO LA CRUZ,Anzoátegui,
+PUNTA DE MATA,Monagas,
+RUBIO,Táchira,
+RIO TOCUYO,Lara,
+SAN FRANCISCO,ambiguo,Municipio de Zulia y localidades homónimas en otros estados
+SANTA RITA,ambiguo,Localidades con ese nombre en Zulia; Aragua y otros estados
+SARARE,Lara,
+SAN ANTONIO DE LOS ALTOS,Miranda,
+SAN ANTONIO DE LOS ATOS,Miranda,tipeo de San Antonio de los Altos
+SAN CARLOS,ambiguo,Capital de Cojedes y también San Carlos del Zulia
+SAN FELIPE,Yaracuy,
+SAN FRANCISCO DE YARE,Miranda,
+SANTA CRUZ DEL ZULIA,Zulia,
+SANTA FE,ambiguo,Localidades con ese nombre en Sucre y otros estados
+SANTA TERESA,ambiguo,Santa Teresa del Tuy (Miranda) u otras localidades homónimas
+TINAQUILLO,Cojedes,
+TOCUYITO,Carabobo,
+TRUJILLO,Trujillo,
+TUCACAS,Falcón,
+TUCANI,Mérida,
+VALLE DE LA PASCUA,Guárico,
+VILLA DEL ROSARIO,Zulia,
+YARITAGUA,Yaracuy,
+GUASIPATI,Bolívar,
+MORON,Carabobo,
+QUIBOR,Lara,

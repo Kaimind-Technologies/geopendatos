@@ -5,7 +5,7 @@
     "version": "0.1.0",
     "description": "Métricas proxy verificadas sobre Venezuela, como archivos JSON estáticos. Cada recurso trae su licencia y su origen.",
     "license": {
-      "name": "Datos: ODbL-1.0 (P01, P02) y CC-BY-4.0 (P03) · Código: MIT"
+      "name": "Datos: ODbL-1.0 (P01, P02 y el cruce de P05 con P01) y CC-BY-4.0 (P03 y P05) · Código: MIT"
     }
   },
   "servers": [
@@ -122,6 +122,46 @@
             "description": "JSON"
           }
         }
+      }
+    },
+    "/redes.json": {
+      "get": {
+        "summary": "P05: redes propias (ASN) de Venezuela: embudo, historia, direcciones IPv4, conexión al exterior, IPv6, sedes e índice de ASN",
+        "responses": {
+          "200": {
+            "description": "JSON"
+          }
+        }
+      }
+    },
+    "/series/redes.json": {
+      "get": {
+        "summary": "P05: redes registradas, nuevas, visibles e IPv6 por año (2004-2026) y serie diaria de la ventana",
+        "responses": {
+          "200": {
+            "description": "JSON"
+          }
+        }
+      }
+    },
+    "/redes/asn/{asn}.json": {
+      "get": {
+        "summary": "P05: ficha de un ASN venezolano (sin nombres de organizaciones ni de personas)",
+        "responses": {
+          "200": {
+            "description": "JSON"
+          }
+        },
+        "parameters": [
+          {
+            "name": "asn",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
       }
     }
   }

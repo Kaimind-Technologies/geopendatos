@@ -1,0 +1,98 @@
+{
+  "asn": 267809,
+  "fecha_asignacion": "2019-03-26",
+  "senal_registro": "allocated",
+  "sede": {
+    "ciudad": "La Morita",
+    "unidad": null
+  },
+  "visible_hoy": true,
+  "visible_ris": true,
+  "visible_routeviews": true,
+  "fraccion_pares": 1.0,
+  "dias_visible_ventana": 29,
+  "dias_ventana": 29,
+  "primera_visibilidad": 2019,
+  "ultima_visibilidad": 2026,
+  "nunca_vista": false,
+  "prefijos": {
+    "ipv4": 15,
+    "ipv6": 1
+  },
+  "espacio_ipv4_24": 16,
+  "anuncia_ipv6": true,
+  "ipv4_solo_registrado_fuera_de_ve": false,
+  "vecinos_aguas_arriba": [
+    {
+      "asn": 1299,
+      "pais": "SE"
+    },
+    {
+      "asn": 2914,
+      "pais": "US"
+    },
+    {
+      "asn": 6057,
+      "pais": "UY"
+    },
+    {
+      "asn": 6939,
+      "pais": "US"
+    },
+    {
+      "asn": 7195,
+      "pais": "CO"
+    },
+    {
+      "asn": 9304,
+      "pais": "HK"
+    },
+    {
+      "asn": 14840,
+      "pais": "BR"
+    },
+    {
+      "asn": 16552,
+      "pais": "US"
+    },
+    {
+      "asn": 19151,
+      "pais": "US"
+    },
+    {
+      "asn": 52320,
+      "pais": "CO"
+    },
+    {
+      "asn": 52468,
+      "pais": "PA"
+    },
+    {
+      "asn": 61573,
+      "pais": "BR"
+    },
+    {
+      "asn": 263237,
+      "pais": "CL"
+    },
+    {
+      "asn": 263703,
+      "pais": "VE"
+    },
+    {
+      "asn": 264409,
+      "pais": "BR"
+    },
+    {
+      "asn": 394684,
+      "pais": "US"
+    }
+  ],
+  "redes_ve_aguas_abajo": 2,
+  "tipo_provisional": "presta conectividad a terceros",
+  "corte": "2026-12-01",
+  "publicacion": "P05",
+  "licencia": "ccby_redes",
+  "nota": "Sin nombres de organizaciones ni de personas (Cambios al plan 2). La sede es la ciudad declarada en el registro, no la cobertura. 'tipo_provisional' es una heurística del registro y de BGP, pendiente de la codificación de dos personas (Q7).",
+  "origen": "p05-redes/output/p05_asn.json"
+}

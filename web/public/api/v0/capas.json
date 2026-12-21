@@ -370,5 +370,57 @@
     "licencia": "geoboundaries",
     "geolibre": null,
     "duckdb": "INSTALL spatial; LOAD spatial; SELECT * FROM 'https://raw.githubusercontent.com/Kaimind-Technologies/venezuela-datos-abiertos/main/p03-crecimiento/output/ven_estados.parquet' LIMIT 10;"
+  },
+  {
+    "id": "redes_sedes",
+    "publicacion": "P05",
+    "descripcion": {
+      "es": "Un punto por red registrada en la ciudad de su sede declarada (no su cobertura), con su año de asignación y su grupo. Dentro de cada ciudad, los puntos se separan en una espiral fija: la posición exacta no significa nada",
+      "en": "One point per registered network at its declared headquarters city (not its coverage), with its assignment year and group. Within each city, points are spread on a fixed spiral: the exact position means nothing"
+    },
+    "formato": "GeoParquet",
+    "url": "https://raw.githubusercontent.com/Kaimind-Technologies/venezuela-datos-abiertos/main/p05-redes/output/redes_sedes.parquet",
+    "filas": 279,
+    "campos": [
+      {
+        "nombre": "asn",
+        "tipo": "BIGINT"
+      },
+      {
+        "nombre": "anio",
+        "tipo": "BIGINT"
+      },
+      {
+        "nombre": "grupo",
+        "tipo": "BIGINT"
+      },
+      {
+        "nombre": "ciudad",
+        "tipo": "VARCHAR"
+      },
+      {
+        "nombre": "unidad",
+        "tipo": "VARCHAR"
+      },
+      {
+        "nombre": "visible_hoy",
+        "tipo": "BOOLEAN"
+      },
+      {
+        "nombre": "lat_ciudad",
+        "tipo": "DOUBLE"
+      },
+      {
+        "nombre": "lon_ciudad",
+        "tipo": "DOUBLE"
+      },
+      {
+        "nombre": "geometry",
+        "tipo": "GEOMETRY('OGC:CRS84')"
+      }
+    ],
+    "licencia": "ccby_redes",
+    "geolibre": "https://web.geolibre.app/?welcome=0&theme=dark&url=https%3A%2F%2Fraw.githubusercontent.com%2FKaimind-Technologies%2Fvenezuela-datos-abiertos%2Fmain%2Fp05-redes%2Fgeolibre%2Fp05_explorar.geolibre.json",
+    "duckdb": "INSTALL spatial; LOAD spatial; SELECT * FROM 'https://raw.githubusercontent.com/Kaimind-Technologies/venezuela-datos-abiertos/main/p05-redes/output/redes_sedes.parquet' LIMIT 10;"
   }
 ]

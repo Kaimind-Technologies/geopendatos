@@ -1,0 +1,40 @@
+{
+  "id": "pct_nacidas_2021_2026_solo_ipv4_fuera_de_ve",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Redes nacidas desde 2021 que anuncian solo IPv4 registrado en otro país",
+    "en": "Networks born since 2021 announcing only IPv4 registered in another country"
+  },
+  "valor": 79.8,
+  "rango": [
+    79.8,
+    80.2
+  ],
+  "unidad": "% de la cohorte",
+  "escala": null,
+  "periodo": "corte: 1 de diciembre de 2026",
+  "estado": "verificada",
+  "nota": {
+    "es": "87 de 109: 8 de cada 10. En 2016-2020: 0 de 56. 'Registrado en otro país' describe el registro, no la propiedad ni el uso.",
+    "en": "87 of 109: 8 in 10. In 2016-2020: 0 of 56. 'Registered in another country' describes the registry, not ownership or use."
+  },
+  "fuentes": [
+    "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+    "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+    "NRO, consolidado nro-delegated-stats de los cinco registros regionales (se arma con los archivos de los registros)",
+    "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+  ],
+  "metodo": {
+    "es": "País de registro (NRO) de cada bloque IPv4 que anuncia cada red visible, según el año de asignación de su ASN.",
+    "en": "Country of registration (NRO) of each IPv4 block announced by each visible network, by its ASN's assignment year."
+  },
+  "pruebas": [
+    "Rejilla k × θ y 1 par"
+  ],
+  "licencia": "ccby_redes",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.pct_nacidas_2021_2026_solo_ipv4_fuera_de_ve",
+    "p05-redes/output/p05_concentracion.json#Q4bis_registro_del_espacio"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

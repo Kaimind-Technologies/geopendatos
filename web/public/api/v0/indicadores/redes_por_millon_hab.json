@@ -1,0 +1,39 @@
+{
+  "id": "redes_por_millon_hab",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Redes registradas por millón de habitantes",
+    "en": "Registered networks per million inhabitants"
+  },
+  "valor": null,
+  "rango": [
+    8.91,
+    10.83
+  ],
+  "unidad": "ASN por millón",
+  "escala": null,
+  "periodo": "corte: 1 de diciembre de 2026",
+  "estado": "verificada",
+  "nota": {
+    "es": "Comparación regional en /series/redes.json.",
+    "en": "Regional comparison in /series/redes.json."
+  },
+  "fuentes": [
+    "NRO, consolidado nro-delegated-stats de los cinco registros regionales (se arma con los archivos de los registros)",
+    "ONU, World Population Prospects 2024, variante media (CC BY 3.0 IGO)",
+    "INE, proyecciones de población 2025 y 2030 (interpolación geométrica para 2026)"
+  ],
+  "metodo": {
+    "es": "Redes registradas (NRO) por millón de habitantes. Venezuela con dos denominadores: ONU (WPP 2024) e INE (interpolación 2026).",
+    "en": "Registered networks (NRO) per million inhabitants. Venezuela with two denominators: UN (WPP 2024) and INE (2026 interpolation)."
+  },
+  "pruebas": [
+    "NRO para todos los países; Venezuela con dos denominadores (ONU e INE)"
+  ],
+  "licencia": "ccby_redes",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.redes_por_millon_hab",
+    "p05-redes/output/p05_historia.json#regional_2026"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

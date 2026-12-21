@@ -12,6 +12,7 @@ on:
       - "p02-concentracion/output/*.json"
       - "p03-crecimiento/output/*.json"
       - "p03-crecimiento/video/serie_anual.json"
+      - "p05-redes/output/**"
       - "p0*/output/*.parquet"
       - "api/**"
       - ".github/workflows/web.yml"

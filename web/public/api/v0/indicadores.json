@@ -431,5 +431,510 @@
       "p03-crecimiento/output/p03_validacion.json#t2_ods_nacional_con_censos"
     ],
     "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p03-crecimiento"
+  },
+  {
+    "id": "redes_registradas",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Redes propias (ASN) registradas en Venezuela",
+      "en": "Own networks (ASNs) registered in Venezuela"
+    },
+    "valor": 310,
+    "rango": null,
+    "unidad": "ASN",
+    "escala": null,
+    "periodo": "corte: 1 de diciembre de 2026",
+    "estado": "verificada",
+    "nota": {
+      "es": "Una red no es una empresa: hay bancos, universidades y organismos. Sin nombres de organizaciones.",
+      "en": "A network is not a company: there are banks, universities and agencies. No organisation names."
+    },
+    "fuentes": [
+      "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026",
+      "NRO, consolidado nro-delegated-stats de los cinco registros regionales (se arma con los archivos de los registros)"
+    ],
+    "metodo": {
+      "es": "Sistemas autónomos con país VE en el archivo de LACNIC del corte. Un ASN es una red con número propio que anuncia sus direcciones al resto de internet por BGP.",
+      "en": "Autonomous systems with country VE in LACNIC's file on the snapshot date. An ASN is a network with its own number that announces its addresses to the rest of the internet via BGP."
+    },
+    "pruebas": [
+      "LACNIC (310) = NRO (310); la NRO se arma con los archivos de los registros: es consistencia, no independencia"
+    ],
+    "licencia": "ccby_redes",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.redes_registradas",
+      "p05-redes/output/p05_registro.json#R",
+      "p05-redes/output/p05_registro.json#T_R_lacnic_vs_nro"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+  },
+  {
+    "id": "redes_visibles",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Redes propias que se ven hoy en internet",
+      "en": "Own networks visible on the internet today"
+    },
+    "valor": 217,
+    "rango": [
+      217,
+      218
+    ],
+    "unidad": "ASN",
+    "escala": null,
+    "periodo": "corte: 1 de diciembre de 2026",
+    "estado": "verificada",
+    "nota": {
+      "es": "Redondeado: unas 220.",
+      "en": "Rounded: about 220."
+    },
+    "fuentes": [
+      "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+      "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+      "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+    ],
+    "metodo": {
+      "es": "ASN registrados que originan al menos un prefijo visto por el 10% o más de los routers con tabla completa de RIPE RIS y RouteViews (10 colectores).",
+      "en": "Registered ASNs originating at least one prefix seen by 10% or more of the full-table routers of RIPE RIS and RouteViews."
+    },
+    "pruebas": [
+      "RIS 217 y RouteViews 217 (Jaccard 1.0); rejilla k × θ; bootstrap de pares (B = 2.000)",
+      "IC del 95%: 217,0-218,0"
+    ],
+    "licencia": "ccby_redes",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.redes_visibles",
+      "p05-redes/output/p05_visibilidad.json#embudo_corte",
+      "p05-redes/output/p05_visibilidad.json#T_V1_ris_vs_routeviews",
+      "p05-redes/output/p05_visibilidad.json#T_V2_rejilla",
+      "p05-redes/output/p05_visibilidad.json#T_V3_bootstrap"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+  },
+  {
+    "id": "redes_activas_30_dias",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Redes visibles en el 90% de los días de un mes",
+      "en": "Networks visible on 90% of days in a month"
+    },
+    "valor": 206,
+    "rango": [
+      195,
+      218
+    ],
+    "unidad": "ASN",
+    "escala": null,
+    "periodo": "2 nov - 1 dic 2026",
+    "estado": "con_advertencia",
+    "nota": {
+      "es": "Depende de cuántos días se exige: entre 195 (todos) y 218 (la mitad). Se publica el rango.",
+      "en": "Depends on how many days are required: from 195 (all) to 218 (half). The range is published."
+    },
+    "fuentes": [
+      "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+      "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+      "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+    ],
+    "metodo": {
+      "es": "Visibles (mismo criterio) en al menos el 90% de los días completos entre el 2 de noviembre y el 1 de diciembre de 2026, con 4 colectores.",
+      "en": "Visible (same criterion) on at least 90% of complete days between 2 November and 1 December 2026, with 4 collectors."
+    },
+    "pruebas": [
+      "Visibles en ≥ 90% de 29 días; RIS 206 y RouteViews 207; depende de cuántos días se exige",
+      "IC del 95%: 206,0-207,0"
+    ],
+    "licencia": "ccby_redes",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.redes_activas_30_dias",
+      "p05-redes/output/p05_visibilidad.json#ventana"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+  },
+  {
+    "id": "redes_nunca_vistas",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Redes registradas que nunca se vieron en BGP",
+      "en": "Registered networks never seen in BGP"
+    },
+    "valor": 67,
+    "rango": [
+      67,
+      67
+    ],
+    "unidad": "ASN",
+    "escala": null,
+    "periodo": "2004-2026",
+    "estado": "con_advertencia",
+    "nota": {
+      "es": "Cota superior: con fotos anuales, una red que vivió menos de un año puede no aparecer.",
+      "en": "Upper bound: with yearly snapshots, a network that lived less than a year may not show up."
+    },
+    "fuentes": [
+      "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+      "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+      "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+    ],
+    "metodo": {
+      "es": "Registradas al corte y nunca vistas: ni en las fotos anuales (2004-2026), ni el día del corte, ni en los 30 días previos.",
+      "en": "Registered on the snapshot date and never seen: not in yearly snapshots (2004-2026), on the snapshot day or in the previous 30 days."
+    },
+    "pruebas": [
+      "Ni en las 23 fotos anuales. ni en el corte. ni en los 29 días; igual con todo k y en las 2.000 réplicas",
+      "IC del 95%: 67,0-67,0"
+    ],
+    "licencia": "ccby_redes",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.redes_nunca_vistas",
+      "p05-redes/output/p05_historia.json#Q3_supervivencia"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+  },
+  {
+    "id": "redes_nacidas_desde_2019",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Redes registradas hoy que nacieron desde 2019",
+      "en": "Networks registered today that were born in 2019 or later"
+    },
+    "valor": 222,
+    "rango": [
+      222,
+      227
+    ],
+    "unidad": "ASN",
+    "escala": null,
+    "periodo": "2019-2026",
+    "estado": "verificada",
+    "nota": {
+      "es": "De 310: 71,6-73,2%, es decir, 7 de cada 10. En junio de 2018 había 88 registradas.",
+      "en": "Out of 310: 71.6-73.2%, i.e. 7 in 10. In June 2018 there were 88 registered."
+    },
+    "fuentes": [
+      "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026",
+      "NRO, consolidado nro-delegated-stats de los cinco registros regionales (se arma con los archivos de los registros)"
+    ],
+    "metodo": {
+      "es": "Fecha de asignación del ASN en LACNIC, contrastada con el consolidado de la NRO y con la primera aparición en las fotos anuales del registro.",
+      "en": "ASN assignment date in LACNIC, checked against the NRO consolidated file and the first appearance in yearly registry snapshots."
+    },
+    "pruebas": [
+      "Fecha de asignación en LACNIC (222), consolidado de la NRO (222) y primera aparición en las fotos anuales del registro (227)"
+    ],
+    "licencia": "ccby_redes",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.redes_nacidas_desde_2019",
+      "p05-redes/output/p05_registro.json"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+  },
+  {
+    "id": "crecimiento_anual_asignaciones_pct",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Ritmo de crecimiento de las nuevas redes registradas",
+      "en": "Growth rate of new network registrations"
+    },
+    "valor": 16.8,
+    "rango": null,
+    "unidad": "% por año",
+    "escala": null,
+    "periodo": "2005-2026",
+    "estado": "verificada",
+    "nota": {
+      "es": "El quiebre coincide con el agotamiento de IPv4 en LACNIC (agosto de 2020). Coincidir no es causalidad.",
+      "en": "The break coincides with IPv4 exhaustion at LACNIC (August 2020). Coinciding is not causation."
+    },
+    "fuentes": [
+      "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+    ],
+    "metodo": {
+      "es": "Modelo binomial negativo con tendencia log-lineal sobre las nuevas asignaciones por año (2005-2026). Quiebre robusto en 2020 (tres métodos de detección coinciden).",
+      "en": "Negative binomial model with a log-linear trend on new assignments per year (2005-2026). Robust break in 2020 (three detection methods agree)."
+    },
+    "pruebas": [
+      "Modelo binomial negativa sobre las nuevas asignaciones 2005-2026",
+      "IC del 95%: 13,0-20,8"
+    ],
+    "licencia": "ccby_redes",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.crecimiento_anual_asignaciones_pct",
+      "p05-redes/output/p05_historia.json#modelo_nuevas"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+  },
+  {
+    "id": "pct_nacidas_2021_2026_solo_ipv4_fuera_de_ve",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Redes nacidas desde 2021 que anuncian solo IPv4 registrado en otro país",
+      "en": "Networks born since 2021 announcing only IPv4 registered in another country"
+    },
+    "valor": 79.8,
+    "rango": [
+      79.8,
+      80.2
+    ],
+    "unidad": "% de la cohorte",
+    "escala": null,
+    "periodo": "corte: 1 de diciembre de 2026",
+    "estado": "verificada",
+    "nota": {
+      "es": "87 de 109: 8 de cada 10. En 2016-2020: 0 de 56. 'Registrado en otro país' describe el registro, no la propiedad ni el uso.",
+      "en": "87 of 109: 8 in 10. In 2016-2020: 0 of 56. 'Registered in another country' describes the registry, not ownership or use."
+    },
+    "fuentes": [
+      "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+      "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+      "NRO, consolidado nro-delegated-stats de los cinco registros regionales (se arma con los archivos de los registros)",
+      "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+    ],
+    "metodo": {
+      "es": "País de registro (NRO) de cada bloque IPv4 que anuncia cada red visible, según el año de asignación de su ASN.",
+      "en": "Country of registration (NRO) of each IPv4 block announced by each visible network, by its ASN's assignment year."
+    },
+    "pruebas": [
+      "Rejilla k × θ y 1 par"
+    ],
+    "licencia": "ccby_redes",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.pct_nacidas_2021_2026_solo_ipv4_fuera_de_ve",
+      "p05-redes/output/p05_concentracion.json#Q4bis_registro_del_espacio"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+  },
+  {
+    "id": "pct_un_solo_vecino_aguas_arriba",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Redes visibles con un solo vecino aguas arriba observado",
+      "en": "Visible networks with a single observed upstream neighbour"
+    },
+    "valor": 47.5,
+    "rango": [
+      47.0,
+      49.8
+    ],
+    "unidad": "% de las redes visibles",
+    "escala": null,
+    "periodo": "corte: 1 de diciembre de 2026",
+    "estado": "verificada",
+    "nota": {
+      "es": "Cota superior de 'un solo proveedor': los colectores no ven los enlaces de respaldo.",
+      "en": "Upper bound of 'a single provider': collectors do not see backup links."
+    },
+    "fuentes": [
+      "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+      "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+      "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+    ],
+    "metodo": {
+      "es": "El AS inmediatamente anterior al origen en los caminos BGP, visto por al menos 2 routers con tabla completa.",
+      "en": "The AS right before the origin in BGP paths, seen by at least 2 full-table routers."
+    },
+    "pruebas": [
+      "RIS 48.4% y RouteViews 47.5% (kappa 0.982)",
+      "IC del 95%: 47,0-48,4"
+    ],
+    "licencia": "ccby_redes",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.pct_un_solo_vecino_aguas_arriba",
+      "p05-redes/output/p05_transito.json"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+  },
+  {
+    "id": "pct_redes_con_ipv6",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Redes visibles que anuncian IPv6",
+      "en": "Visible networks announcing IPv6"
+    },
+    "valor": 64.5,
+    "rango": [
+      64.5,
+      65.0
+    ],
+    "unidad": "% de las redes visibles",
+    "escala": null,
+    "periodo": "corte: 1 de diciembre de 2026",
+    "estado": "con_advertencia",
+    "nota": {
+      "es": "Solo BGP: anunciar IPv6 no dice cuántos usuarios lo usan.",
+      "en": "BGP only: announcing IPv6 says nothing about how many users use it."
+    },
+    "fuentes": [
+      "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+      "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+      "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+    ],
+    "metodo": {
+      "es": "Redes visibles que originan al menos un prefijo IPv6 visto por el 10% de los routers IPv6 con tabla completa.",
+      "en": "Visible networks originating at least one IPv6 prefix seen by 10% of full-table IPv6 routers."
+    },
+    "pruebas": [
+      "RIS frente a RouteViews: 0.5 puntos; sin fuente del lado del usuario"
+    ],
+    "licencia": "ccby_redes",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.pct_redes_con_ipv6",
+      "p05-redes/output/p05_ipv6.json"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+  },
+  {
+    "id": "espacio_ipv4_cr1_pct",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Espacio IPv4 anunciado por la red más grande",
+      "en": "IPv4 space announced by the largest network"
+    },
+    "valor": 38.35,
+    "rango": [
+      38.33,
+      38.35
+    ],
+    "unidad": "% del espacio IPv4 anunciado",
+    "escala": null,
+    "periodo": "corte: 1 de diciembre de 2026",
+    "estado": "verificada",
+    "nota": {
+      "es": "Direcciones IP no son clientes (CGNAT): es espacio anunciado, no participación.",
+      "en": "IP addresses are not customers (CGNAT): this is announced space, not share."
+    },
+    "fuentes": [
+      "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+      "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+      "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+    ],
+    "metodo": {
+      "es": "Bloques /24 equivalentes, sin doble conteo: cada dirección se atribuye al origen del prefijo más específico que la cubre.",
+      "en": "/24 equivalents, without double counting: each address goes to the origin of the most specific prefix covering it."
+    },
+    "pruebas": [
+      "Rejilla k × θ y bootstrap de pares",
+      "IC del 95%: 38,34-38,35"
+    ],
+    "licencia": "ccby_redes",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.espacio_ipv4_cr1_pct",
+      "p05-redes/output/p05_concentracion.json"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+  },
+  {
+    "id": "pct_sedes_gran_caracas",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Redes visibles con sede registrada en Gran Caracas",
+      "en": "Visible networks headquartered in Greater Caracas"
+    },
+    "valor": 38.7,
+    "rango": null,
+    "unidad": "% de las redes visibles",
+    "escala": null,
+    "periodo": "corte: 1 de diciembre de 2026",
+    "estado": "verificada",
+    "nota": {
+      "es": "Sede registrada, no cobertura.",
+      "en": "Registered headquarters, not coverage."
+    },
+    "fuentes": [
+      "LACNIC, archivo de geolocalización lacnic.db (política LAC-2018-3): ciudad declarada de cada ASN",
+      "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+      "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)"
+    ],
+    "metodo": {
+      "es": "Ciudad declarada de cada ASN en lacnic.db, asignada a su estado. Distrito Capital y Miranda van juntos.",
+      "en": "Declared city of each ASN in lacnic.db, assigned to its state. Distrito Capital and Miranda are combined."
+    },
+    "pruebas": [
+      "Ciudad vacía o ambigua: 9.7% de R (límite 20%)"
+    ],
+    "licencia": "ccby_redes",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.pct_sedes_gran_caracas",
+      "p05-redes/output/p05_territorio.json"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+  },
+  {
+    "id": "redes_visibles_por_100k_construcciones",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Redes visibles por cada 100 mil construcciones",
+      "en": "Visible networks per 100,000 structures"
+    },
+    "valor": 2.0,
+    "rango": [
+      2.0,
+      2.01
+    ],
+    "unidad": "ASN",
+    "escala": null,
+    "periodo": "corte: 1 de diciembre de 2026",
+    "estado": "verificada",
+    "nota": {
+      "es": "Es contexto, no un indicador de cobertura.",
+      "en": "Context, not a coverage indicator."
+    },
+    "fuentes": [
+      "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+      "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+      "Construcciones por estado de P01, leídas de esta misma API (estados.json, indicadores.json)"
+    ],
+    "metodo": {
+      "es": "Redes visibles divididas por las construcciones de P01 (leídas de esta API).",
+      "en": "Visible networks divided by P01 structures (read from this API)."
+    },
+    "pruebas": [
+      "V con las construcciones de P01 (leídas de nuestra API)"
+    ],
+    "licencia": "odbl",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.redes_visibles_por_100k_construcciones",
+      "p05-redes/output/p05_visibilidad.json#N1_por_100k_construcciones"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+  },
+  {
+    "id": "redes_por_millon_hab",
+    "publicacion": "P05",
+    "nombre": {
+      "es": "Redes registradas por millón de habitantes",
+      "en": "Registered networks per million inhabitants"
+    },
+    "valor": null,
+    "rango": [
+      8.91,
+      10.83
+    ],
+    "unidad": "ASN por millón",
+    "escala": null,
+    "periodo": "corte: 1 de diciembre de 2026",
+    "estado": "verificada",
+    "nota": {
+      "es": "Comparación regional en /series/redes.json.",
+      "en": "Regional comparison in /series/redes.json."
+    },
+    "fuentes": [
+      "NRO, consolidado nro-delegated-stats de los cinco registros regionales (se arma con los archivos de los registros)",
+      "ONU, World Population Prospects 2024, variante media (CC BY 3.0 IGO)",
+      "INE, proyecciones de población 2025 y 2030 (interpolación geométrica para 2026)"
+    ],
+    "metodo": {
+      "es": "Redes registradas (NRO) por millón de habitantes. Venezuela con dos denominadores: ONU (WPP 2024) e INE (interpolación 2026).",
+      "en": "Registered networks (NRO) per million inhabitants. Venezuela with two denominators: UN (WPP 2024) and INE (2026 interpolation)."
+    },
+    "pruebas": [
+      "NRO para todos los países; Venezuela con dos denominadores (ONU e INE)"
+    ],
+    "licencia": "ccby_redes",
+    "origen": [
+      "p05-redes/output/p05_cifras.json#cifras.redes_por_millon_hab",
+      "p05-redes/output/p05_historia.json#regional_2026"
+    ],
+    "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
   }
 ]

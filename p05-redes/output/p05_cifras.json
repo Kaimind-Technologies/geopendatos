@@ -1,0 +1,334 @@
+{
+ "corte": "2026-12-01",
+ "titular": {
+  "es": "7 de cada 10 redes propias del internet venezolano nacieron desde 2019",
+  "en": "7 in 10 of Venezuela's own internet networks were born in 2019 or later",
+  "cifra": "redes_nacidas_desde_2019"
+ },
+ "cifras": {
+  "redes_registradas": {
+   "valor": 310,
+   "rango": null,
+   "ic95": null,
+   "unidad": "ASN",
+   "semaforo": "verde",
+   "prueba": "LACNIC (310) = NRO (310); la NRO se arma con los archivos de los registros: es consistencia, no independencia",
+   "nota": "300 organizaciones (sin nombres)",
+   "redondeo": null,
+   "origen": [
+    "p05_registro.json#R",
+    "p05_registro.json#T_R_lacnic_vs_nro"
+   ]
+  },
+  "redes_visibles": {
+   "valor": 217,
+   "rango": [
+    217,
+    218
+   ],
+   "ic95": [
+    217.0,
+    218.0
+   ],
+   "unidad": "ASN",
+   "semaforo": "verde",
+   "prueba": "RIS 217 y RouteViews 217 (Jaccard 1.0); rejilla k × θ; bootstrap de pares (B = 2.000)",
+   "nota": null,
+   "redondeo": 220,
+   "origen": [
+    "p05_visibilidad.json#embudo_corte",
+    "p05_visibilidad.json#T_V1_ris_vs_routeviews",
+    "p05_visibilidad.json#T_V2_rejilla",
+    "p05_visibilidad.json#T_V3_bootstrap"
+   ]
+  },
+  "redes_activas_30_dias": {
+   "valor": 206,
+   "rango": [
+    195,
+    218
+   ],
+   "ic95": [
+    206.0,
+    207.0
+   ],
+   "unidad": "ASN",
+   "semaforo": "amarillo",
+   "prueba": "Visibles en ≥ 90% de 29 días; RIS 206 y RouteViews 207; depende de cuántos días se exige",
+   "nota": "El rango va de exigir el 100% de los días al 50%; se publica como rango",
+   "redondeo": null,
+   "origen": [
+    "p05_visibilidad.json#ventana"
+   ]
+  },
+  "redes_nunca_vistas": {
+   "valor": 67,
+   "rango": [
+    67,
+    67
+   ],
+   "ic95": [
+    67.0,
+    67.0
+   ],
+   "unidad": "ASN",
+   "semaforo": "amarillo",
+   "prueba": "Ni en las 23 fotos anuales. ni en el corte. ni en los 29 días; igual con todo k y en las 2.000 réplicas",
+   "nota": "Cota superior: con fotos anuales, una red que vivió menos de un año puede no aparecer",
+   "redondeo": null,
+   "origen": [
+    "p05_historia.json#Q3_supervivencia"
+   ]
+  },
+  "redes_nacidas_desde_2019": {
+   "valor": 222,
+   "rango": [
+    222,
+    227
+   ],
+   "ic95": null,
+   "unidad": "ASN",
+   "semaforo": "verde",
+   "prueba": "Fecha de asignación en LACNIC (222), consolidado de la NRO (222) y primera aparición en las fotos anuales del registro (227)",
+   "nota": "De 310 redes registradas hoy: 71.6-73.2%. La fecha de LACNIC y la primera foto anual clasifican igual 305 de 310",
+   "redondeo": null,
+   "origen": [
+    "p05_registro.json",
+    "data/p05/registro/nro-delegated-stats-20261201"
+   ]
+  },
+  "pct_redes_nacidas_desde_2019": {
+   "valor": 71.6,
+   "rango": [
+    71.6,
+    73.2
+   ],
+   "ic95": null,
+   "unidad": "% de las redes registradas",
+   "semaforo": "verde",
+   "prueba": "Mismo cálculo que redes_nacidas_desde_2019",
+   "nota": null,
+   "redondeo": "7 de cada 10",
+   "origen": [
+    "p05_registro.json"
+   ]
+  },
+  "redes_registradas_2018": {
+   "valor": 88,
+   "rango": null,
+   "ic95": null,
+   "unidad": "ASN",
+   "semaforo": "verde",
+   "prueba": "Foto del registro de LACNIC del 15-jun-2018",
+   "nota": null,
+   "redondeo": null,
+   "origen": [
+    "p05_registro.json#serie_registro"
+   ]
+  },
+  "crecimiento_anual_asignaciones_pct": {
+   "valor": 16.8,
+   "rango": null,
+   "ic95": [
+    13.0,
+    20.8
+   ],
+   "unidad": "% por año",
+   "semaforo": "verde",
+   "prueba": "Modelo binomial negativa sobre las nuevas asignaciones 2005-2026",
+   "nota": null,
+   "redondeo": null,
+   "origen": [
+    "p05_historia.json#modelo_nuevas"
+   ]
+  },
+  "quiebre_asignaciones": {
+   "valor": [
+    2020
+   ],
+   "rango": null,
+   "ic95": null,
+   "unidad": "año",
+   "semaforo": "verde",
+   "prueba": "PELT (BIC), segmentación binaria (penalización ×2) y PELT rbf coinciden",
+   "nota": "Se dice 'coincide con' el agotamiento de IPv4 en LACNIC (19-ago-2020), no 'se debe a'",
+   "redondeo": null,
+   "origen": [
+    "p05_historia.json#quiebres_nuevas"
+   ]
+  },
+  "pct_redes_solo_ipv4_fuera_de_ve": {
+   "valor": 43.3,
+   "rango": [
+    43.3,
+    43.5
+   ],
+   "ic95": null,
+   "unidad": "% de las redes visibles con IPv4",
+   "semaforo": "verde",
+   "prueba": "LACNIC y NRO coinciden en el espacio VE; la rejilla mueve 0.2 puntos",
+   "nota": "90 de 208. 'Registrado en otro país' describe el registro, no la propiedad ni el uso",
+   "redondeo": null,
+   "origen": [
+    "p05_concentracion.json#Q4bis_registro_del_espacio"
+   ]
+  },
+  "pct_nacidas_2021_2026_solo_ipv4_fuera_de_ve": {
+   "valor": 79.8,
+   "rango": [
+    79.8,
+    80.2
+   ],
+   "ic95": null,
+   "unidad": "% de la cohorte",
+   "semaforo": "verde",
+   "prueba": "Rejilla k × θ y 1 par",
+   "nota": "87 de 109; en 2016-2020: 0 de 56",
+   "redondeo": "8 de cada 10",
+   "origen": [
+    "p05_concentracion.json#Q4bis_registro_del_espacio"
+   ]
+  },
+  "pct_espacio_ipv4_registrado_en_ve": {
+   "valor": 87.07,
+   "rango": null,
+   "ic95": null,
+   "unidad": "% del espacio IPv4 anunciado",
+   "semaforo": "verde",
+   "prueba": "LACNIC = NRO",
+   "nota": null,
+   "redondeo": null,
+   "origen": [
+    "p05_concentracion.json#Q4bis_registro_del_espacio"
+   ]
+  },
+  "pct_un_solo_vecino_aguas_arriba": {
+   "valor": 47.5,
+   "rango": [
+    47.0,
+    49.8
+   ],
+   "ic95": [
+    47.0,
+    48.4
+   ],
+   "unidad": "% de las redes visibles",
+   "semaforo": "verde",
+   "prueba": "RIS 48.4% y RouteViews 47.5% (kappa 0.982)",
+   "nota": "Cota superior de 'un solo proveedor': los colectores no ven los enlaces de respaldo",
+   "redondeo": null,
+   "origen": [
+    "p05_transito.json"
+   ]
+  },
+  "pct_espacio_primera_salida_ee_uu": {
+   "valor": 73.28,
+   "rango": null,
+   "ic95": null,
+   "unidad": "% del espacio IPv4 anunciado",
+   "semaforo": "verde",
+   "prueba": "Primer AS extranjero (país de registro, NRO) en los caminos de los pares con tabla completa",
+   "nota": "País de registro del AS, no la ubicación física de sus enlaces",
+   "redondeo": null,
+   "origen": [
+    "p05_transito.json#salidas_al_exterior"
+   ]
+  },
+  "pct_redes_con_ipv6": {
+   "valor": 64.5,
+   "rango": [
+    64.5,
+    65.0
+   ],
+   "ic95": null,
+   "unidad": "% de las redes visibles",
+   "semaforo": "amarillo",
+   "prueba": "RIS frente a RouteViews: 0.5 puntos; sin fuente del lado del usuario",
+   "nota": "Anunciar IPv6 no dice cuántos usuarios navegan por IPv6",
+   "redondeo": null,
+   "origen": [
+    "p05_ipv6.json"
+   ]
+  },
+  "espacio_ipv4_cr1_pct": {
+   "valor": 38.35,
+   "rango": [
+    38.33,
+    38.35
+   ],
+   "ic95": [
+    38.34,
+    38.35
+   ],
+   "unidad": "% del espacio IPv4 anunciado",
+   "semaforo": "verde",
+   "prueba": "Rejilla k × θ y bootstrap de pares",
+   "nota": "Direcciones IP no son clientes (CGNAT). Espacio anunciado, no participación",
+   "redondeo": null,
+   "origen": [
+    "p05_concentracion.json"
+   ]
+  },
+  "espacio_ipv4_cr4_pct": {
+   "valor": 75.87,
+   "rango": [
+    75.85,
+    75.88
+   ],
+   "ic95": null,
+   "unidad": "% del espacio IPv4 anunciado",
+   "semaforo": "verde",
+   "prueba": "Rejilla k × θ",
+   "nota": null,
+   "redondeo": null,
+   "origen": [
+    "p05_concentracion.json"
+   ]
+  },
+  "pct_sedes_gran_caracas": {
+   "valor": 38.7,
+   "rango": null,
+   "ic95": null,
+   "unidad": "% de las redes visibles",
+   "semaforo": "verde",
+   "prueba": "Ciudad vacía o ambigua: 9.7% de R (límite 20%)",
+   "nota": "Sede declarada en el registro, no cobertura",
+   "redondeo": null,
+   "origen": [
+    "p05_territorio.json"
+   ]
+  },
+  "redes_por_millon_hab": {
+   "valor": null,
+   "rango": [
+    8.91,
+    10.83
+   ],
+   "ic95": null,
+   "unidad": "ASN registrados por millón de habitantes",
+   "semaforo": "verde",
+   "prueba": "NRO para todos los países; Venezuela con dos denominadores (ONU e INE)",
+   "nota": null,
+   "redondeo": null,
+   "origen": [
+    "p05_historia.json#regional_2026"
+   ]
+  },
+  "redes_visibles_por_100k_construcciones": {
+   "valor": 2.0,
+   "rango": [
+    2.0,
+    2.01
+   ],
+   "ic95": null,
+   "unidad": "ASN por 100 mil construcciones",
+   "semaforo": "verde",
+   "prueba": "V con las construcciones de P01 (leídas de nuestra API)",
+   "nota": null,
+   "redondeo": null,
+   "origen": [
+    "p05_visibilidad.json#N1_por_100k_construcciones"
+   ]
+  }
+ }
+}

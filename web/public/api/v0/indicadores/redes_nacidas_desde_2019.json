@@ -1,0 +1,38 @@
+{
+  "id": "redes_nacidas_desde_2019",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Redes registradas hoy que nacieron desde 2019",
+    "en": "Networks registered today that were born in 2019 or later"
+  },
+  "valor": 222,
+  "rango": [
+    222,
+    227
+  ],
+  "unidad": "ASN",
+  "escala": null,
+  "periodo": "2019-2026",
+  "estado": "verificada",
+  "nota": {
+    "es": "De 310: 71,6-73,2%, es decir, 7 de cada 10. En junio de 2018 había 88 registradas.",
+    "en": "Out of 310: 71.6-73.2%, i.e. 7 in 10. In June 2018 there were 88 registered."
+  },
+  "fuentes": [
+    "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026",
+    "NRO, consolidado nro-delegated-stats de los cinco registros regionales (se arma con los archivos de los registros)"
+  ],
+  "metodo": {
+    "es": "Fecha de asignación del ASN en LACNIC, contrastada con el consolidado de la NRO y con la primera aparición en las fotos anuales del registro.",
+    "en": "ASN assignment date in LACNIC, checked against the NRO consolidated file and the first appearance in yearly registry snapshots."
+  },
+  "pruebas": [
+    "Fecha de asignación en LACNIC (222), consolidado de la NRO (222) y primera aparición en las fotos anuales del registro (227)"
+  ],
+  "licencia": "ccby_redes",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.redes_nacidas_desde_2019",
+    "p05-redes/output/p05_registro.json"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

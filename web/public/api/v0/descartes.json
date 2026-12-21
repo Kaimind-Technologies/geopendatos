@@ -115,5 +115,83 @@
       "en": "WSF-Evolution ends in 2015: there is no second source."
     },
     "documento": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/blob/main/p03-crecimiento/README.md"
+  },
+  {
+    "id": "p05_quiebres_redes_visibles",
+    "publicacion": "P05",
+    "afirmacion": {
+      "es": "Cambios bruscos en la cantidad de redes visibles en 2009, 2014, 2019 y 2024",
+      "en": "Sharp changes in the number of visible networks in 2009, 2014, 2019 and 2024"
+    },
+    "por_que": {
+      "es": "Son escalones cada 5 años exactos sobre una serie que crece todos los años: la prueba de cambio de nivel corta así cualquier tendencia. Solo se publica el quiebre de 2020 en las nuevas asignaciones, que encuentran los tres métodos.",
+      "en": "They are steps exactly 5 years apart on a series that grows every year: a level-shift test cuts any trend that way. Only the 2020 break in new assignments, found by all three methods, is published."
+    },
+    "documento": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/blob/main/p05-redes/VALIDACION.md"
+  },
+  {
+    "id": "p05_un_solo_proveedor",
+    "publicacion": "P05",
+    "afirmacion": {
+      "es": "El 47,5% de las redes depende de un solo proveedor",
+      "en": "47.5% of networks depend on a single provider"
+    },
+    "por_que": {
+      "es": "Los colectores no ven los enlaces de respaldo ni muchos acuerdos entre redes. Lo que se mide es 'un solo vecino aguas arriba observado', una cota superior, y se publica así.",
+      "en": "Collectors do not see backup links or many agreements between networks. What is measured is 'a single observed upstream neighbour', an upper bound, and it is published as such."
+    },
+    "documento": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/blob/main/p05-redes/VALIDACION.md"
+  },
+  {
+    "id": "p05_tipo_de_red",
+    "publicacion": "P05",
+    "afirmacion": {
+      "es": "El 85,3% de las redes visibles presta internet a terceros",
+      "en": "85.3% of visible networks provide internet to third parties"
+    },
+    "por_que": {
+      "es": "Es una heurística del registro y de BGP. Hasta que dos personas codifiquen la muestra por separado y coincidan (kappa ≥ 0,60), no se publican categorías.",
+      "en": "It is a registry and BGP heuristic. Until two people code the sample independently and agree (kappa ≥ 0.60), no categories are published."
+    },
+    "documento": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/blob/main/p05-redes/VALIDACION.md"
+  },
+  {
+    "id": "p05_activas_cifra_unica",
+    "publicacion": "P05",
+    "afirmacion": {
+      "es": "Hay exactamente 206 redes activas",
+      "en": "There are exactly 206 active networks"
+    },
+    "por_que": {
+      "es": "Depende de cuántos días del mes se exige verla: entre 195 (todos) y 218 (la mitad). Se publica el rango.",
+      "en": "It depends on how many days of the month it must be seen: from 195 (all) to 218 (half). The range is published."
+    },
+    "documento": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/blob/main/p05-redes/VALIDACION.md"
+  },
+  {
+    "id": "p05_medio_de_acceso",
+    "publicacion": "P05",
+    "afirmacion": {
+      "es": "Cuántas redes son de fibra, de radio o satelitales",
+      "en": "How many networks are fibre, radio or satellite"
+    },
+    "por_que": {
+      "es": "El medio de acceso no aparece en el registro ni en BGP. Deducirlo del nombre de la organización sería adivinar.",
+      "en": "The access technology is not in the registry or in BGP. Inferring it from the organisation's name would be guessing."
+    },
+    "documento": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/blob/main/p05-redes/VALIDACION.md"
+  },
+  {
+    "id": "p05_ipv6_usuarios",
+    "publicacion": "P05",
+    "afirmacion": {
+      "es": "Cuántos usuarios navegan por IPv6 en Venezuela",
+      "en": "How many users browse over IPv6 in Venezuela"
+    },
+    "por_que": {
+      "es": "Anunciar IPv6 no dice cuántos lo usan, y no hay una fuente abierta del lado del usuario con términos claros. Se publica solo el % de redes que lo anuncian.",
+      "en": "Announcing IPv6 does not say how many use it, and there is no open user-side source with clear terms. Only the share of networks announcing it is published."
+    },
+    "documento": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/blob/main/p05-redes/VALIDACION.md"
   }
 ]

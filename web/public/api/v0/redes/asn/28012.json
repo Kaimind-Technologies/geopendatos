@@ -1,0 +1,46 @@
+{
+  "asn": 28012,
+  "fecha_asignacion": "2008-10-23",
+  "senal_registro": "sin_bloques",
+  "sede": {
+    "ciudad": "Caracas",
+    "unidad": "Distrito Capital + Miranda"
+  },
+  "visible_hoy": true,
+  "visible_ris": true,
+  "visible_routeviews": true,
+  "fraccion_pares": 0.994,
+  "dias_visible_ventana": 29,
+  "dias_ventana": 29,
+  "primera_visibilidad": 2009,
+  "ultima_visibilidad": 2026,
+  "nunca_vista": false,
+  "prefijos": {
+    "ipv4": 2,
+    "ipv6": 0
+  },
+  "espacio_ipv4_24": 2,
+  "anuncia_ipv6": false,
+  "ipv4_solo_registrado_fuera_de_ve": true,
+  "vecinos_aguas_arriba": [
+    {
+      "asn": 19978,
+      "pais": "AR"
+    },
+    {
+      "asn": 27717,
+      "pais": "VE"
+    },
+    {
+      "asn": 32787,
+      "pais": "US"
+    }
+  ],
+  "redes_ve_aguas_abajo": 0,
+  "tipo_provisional": "sin señal de que preste conectividad a terceros",
+  "corte": "2026-12-01",
+  "publicacion": "P05",
+  "licencia": "ccby_redes",
+  "nota": "Sin nombres de organizaciones ni de personas (Cambios al plan 2). La sede es la ciudad declarada en el registro, no la cobertura. 'tipo_provisional' es una heurística del registro y de BGP, pendiente de la codificación de dos personas (Q7).",
+  "origen": "p05-redes/output/p05_asn.json"
+}

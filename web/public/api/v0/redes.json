@@ -1,0 +1,2884 @@
+{
+  "publicacion": "P05",
+  "corte": "2026-12-01",
+  "titular": {
+    "es": "7 de cada 10 redes propias del internet venezolano nacieron desde 2019",
+    "en": "7 in 10 of Venezuela's own internet networks were born in 2019 or later",
+    "cifra": "redes_nacidas_desde_2019"
+  },
+  "embudo": [
+    {
+      "id": "redes_registradas",
+      "nombre": {
+        "es": "Registradas",
+        "en": "Registered"
+      },
+      "definicion": {
+        "es": "ASN con país VE en el archivo de LACNIC",
+        "en": "ASNs with country VE in LACNIC's file"
+      },
+      "valor": 310,
+      "rango": null,
+      "ic95": null,
+      "estado": "verificada",
+      "prueba": "LACNIC (310) = NRO (310); la NRO se arma con los archivos de los registros: es consistencia, no independencia",
+      "nota": "300 organizaciones (sin nombres)"
+    },
+    {
+      "id": "redes_visibles",
+      "nombre": {
+        "es": "Visibles hoy",
+        "en": "Visible today"
+      },
+      "definicion": {
+        "es": "Originan un prefijo visto por ≥ 10% de los routers con tabla completa",
+        "en": "Originate a prefix seen by ≥ 10% of full-table routers"
+      },
+      "valor": 217,
+      "rango": [
+        217,
+        218
+      ],
+      "ic95": [
+        217.0,
+        218.0
+      ],
+      "estado": "verificada",
+      "prueba": "RIS 217 y RouteViews 217 (Jaccard 1.0); rejilla k × θ; bootstrap de pares (B = 2.000)",
+      "nota": null
+    },
+    {
+      "id": "redes_activas_30_dias",
+      "nombre": {
+        "es": "Activas en el mes",
+        "en": "Active over the month"
+      },
+      "definicion": {
+        "es": "Visibles en ≥ 90% de los días de la ventana",
+        "en": "Visible on ≥ 90% of window days"
+      },
+      "valor": 206,
+      "rango": [
+        195,
+        218
+      ],
+      "ic95": [
+        206.0,
+        207.0
+      ],
+      "estado": "con_advertencia",
+      "prueba": "Visibles en ≥ 90% de 29 días; RIS 206 y RouteViews 207; depende de cuántos días se exige",
+      "nota": "El rango va de exigir el 100% de los días al 50%; se publica como rango"
+    },
+    {
+      "id": "redes_nunca_vistas",
+      "nombre": {
+        "es": "Nunca vistas",
+        "en": "Never seen"
+      },
+      "definicion": {
+        "es": "Registradas y nunca vistas en BGP (cota superior)",
+        "en": "Registered and never seen in BGP (upper bound)"
+      },
+      "valor": 67,
+      "rango": [
+        67,
+        67
+      ],
+      "ic95": [
+        67.0,
+        67.0
+      ],
+      "estado": "con_advertencia",
+      "prueba": "Ni en las 23 fotos anuales. ni en el corte. ni en los 29 días; igual con todo k y en las 2.000 réplicas",
+      "nota": "Cota superior: con fotos anuales, una red que vivió menos de un año puede no aparecer"
+    }
+  ],
+  "historia": {
+    "redes_nacidas_desde_2019": {
+      "valor": 222,
+      "rango": [
+        222,
+        227
+      ],
+      "ic95": null,
+      "unidad": "ASN",
+      "semaforo": "verde",
+      "prueba": "Fecha de asignación en LACNIC (222), consolidado de la NRO (222) y primera aparición en las fotos anuales del registro (227)",
+      "nota": "De 310 redes registradas hoy: 71.6-73.2%. La fecha de LACNIC y la primera foto anual clasifican igual 305 de 310",
+      "redondeo": null,
+      "origen": [
+        "p05_registro.json",
+        "data/p05/registro/nro-delegated-stats-20261201"
+      ]
+    },
+    "pct_redes_nacidas_desde_2019": {
+      "valor": 71.6,
+      "rango": [
+        71.6,
+        73.2
+      ],
+      "ic95": null,
+      "unidad": "% de las redes registradas",
+      "semaforo": "verde",
+      "prueba": "Mismo cálculo que redes_nacidas_desde_2019",
+      "nota": null,
+      "redondeo": "7 de cada 10",
+      "origen": [
+        "p05_registro.json"
+      ]
+    },
+    "redes_registradas_2018": {
+      "valor": 88,
+      "rango": null,
+      "ic95": null,
+      "unidad": "ASN",
+      "semaforo": "verde",
+      "prueba": "Foto del registro de LACNIC del 15-jun-2018",
+      "nota": null,
+      "redondeo": null,
+      "origen": [
+        "p05_registro.json#serie_registro"
+      ]
+    },
+    "crecimiento_anual_asignaciones_pct": {
+      "valor": 16.8,
+      "rango": null,
+      "ic95": [
+        13.0,
+        20.8
+      ],
+      "unidad": "% por año",
+      "semaforo": "verde",
+      "prueba": "Modelo binomial negativa sobre las nuevas asignaciones 2005-2026",
+      "nota": null,
+      "redondeo": null,
+      "origen": [
+        "p05_historia.json#modelo_nuevas"
+      ]
+    },
+    "quiebre_asignaciones": {
+      "valor": [
+        2020
+      ],
+      "rango": null,
+      "ic95": null,
+      "unidad": "año",
+      "semaforo": "verde",
+      "prueba": "PELT (BIC), segmentación binaria (penalización ×2) y PELT rbf coinciden",
+      "nota": "Se dice 'coincide con' el agotamiento de IPv4 en LACNIC (19-ago-2020), no 'se debe a'",
+      "redondeo": null,
+      "origen": [
+        "p05_historia.json#quiebres_nuevas"
+      ]
+    }
+  },
+  "direcciones_ipv4": {
+    "pct_espacio_registrado_en_ve": 87.07,
+    "pct_espacio_por_pais_de_registro": {
+      "VE": 87.07,
+      "US": 8.87,
+      "SC": 3.26,
+      "ES": 0.69,
+      "AR": 0.07,
+      "CO": 0.03,
+      "VG": 0.0
+    },
+    "pct_redes_solo_ipv4_registrado_fuera": {
+      "valor": 43.3,
+      "rango": [
+        43.3,
+        43.5
+      ],
+      "ic95": null,
+      "unidad": "% de las redes visibles con IPv4",
+      "semaforo": "verde",
+      "prueba": "LACNIC y NRO coinciden en el espacio VE; la rejilla mueve 0.2 puntos",
+      "nota": "90 de 208. 'Registrado en otro país' describe el registro, no la propiedad ni el uso",
+      "redondeo": null,
+      "origen": [
+        "p05_concentracion.json#Q4bis_registro_del_espacio"
+      ]
+    },
+    "por_cohorte_de_asignacion": {
+      "2016_2020": {
+        "redes": 56,
+        "solo_fuera": 0,
+        "pct": 0.0
+      },
+      "2021_2026": {
+        "redes": 109,
+        "solo_fuera": 87,
+        "pct": 79.8
+      },
+      "hasta_2015": {
+        "redes": 43,
+        "solo_fuera": 3,
+        "pct": 7.0
+      }
+    },
+    "nota": {
+      "es": "'Registrado en otro país' describe el registro del bloque, no la propiedad ni el uso.",
+      "en": "'Registered in another country' describes the block's registry, not ownership or use."
+    }
+  },
+  "espacio_ipv4_anunciado": {
+    "cr1_pct": {
+      "valor": 38.35,
+      "rango": [
+        38.33,
+        38.35
+      ],
+      "ic95": [
+        38.34,
+        38.35
+      ],
+      "unidad": "% del espacio IPv4 anunciado",
+      "semaforo": "verde",
+      "prueba": "Rejilla k × θ y bootstrap de pares",
+      "nota": "Direcciones IP no son clientes (CGNAT). Espacio anunciado, no participación",
+      "redondeo": null,
+      "origen": [
+        "p05_concentracion.json"
+      ]
+    },
+    "cr4_pct": {
+      "valor": 75.87,
+      "rango": [
+        75.85,
+        75.88
+      ],
+      "ic95": null,
+      "unidad": "% del espacio IPv4 anunciado",
+      "semaforo": "verde",
+      "prueba": "Rejilla k × θ",
+      "nota": null,
+      "redondeo": null,
+      "origen": [
+        "p05_concentracion.json"
+      ]
+    },
+    "hhi": 2245.7,
+    "nota": {
+      "es": "Direcciones IP no son clientes (CGNAT): espacio anunciado, no participación.",
+      "en": "IP addresses are not customers (CGNAT): announced space, not share."
+    }
+  },
+  "conexion_exterior": {
+    "un_solo_vecino_aguas_arriba": {
+      "valor": 47.5,
+      "rango": [
+        47.0,
+        49.8
+      ],
+      "ic95": [
+        47.0,
+        48.4
+      ],
+      "unidad": "% de las redes visibles",
+      "semaforo": "verde",
+      "prueba": "RIS 48.4% y RouteViews 47.5% (kappa 0.982)",
+      "nota": "Cota superior de 'un solo proveedor': los colectores no ven los enlaces de respaldo",
+      "redondeo": null,
+      "origen": [
+        "p05_transito.json"
+      ]
+    },
+    "pct_solo_vecinos_venezolanos": 71.0,
+    "as_extranjeros_como_primera_salida": 66,
+    "pct_espacio_por_pais_de_primera_salida": {
+      "US": 73.28,
+      "CO": 15.18,
+      "IT": 6.03,
+      "AR": 2.82,
+      "SE": 0.82,
+      "ES": 0.62,
+      "BR": 0.38,
+      "UY": 0.19,
+      "CH": 0.12,
+      "AU": 0.09,
+      "LU": 0.08,
+      "PA": 0.08,
+      "SG": 0.05,
+      "DO": 0.05,
+      "AO": 0.04,
+      "FR": 0.03,
+      "CL": 0.03,
+      "AE": 0.03,
+      "HK": 0.03,
+      "DE": 0.02,
+      "CA": 0.02,
+      "LK": 0.01,
+      "PR": 0.01,
+      "IN": 0.0
+    },
+    "nota": {
+      "es": "País de registro del primer AS extranjero en el camino, no la ubicación física de los enlaces.",
+      "en": "Country of registration of the first foreign AS on the path, not the physical location of links."
+    }
+  },
+  "ipv6": {
+    "pct_redes_visibles": {
+      "valor": 64.5,
+      "rango": [
+        64.5,
+        65.0
+      ],
+      "ic95": null,
+      "unidad": "% de las redes visibles",
+      "semaforo": "amarillo",
+      "prueba": "RIS frente a RouteViews: 0.5 puntos; sin fuente del lado del usuario",
+      "nota": "Anunciar IPv6 no dice cuántos usuarios navegan por IPv6",
+      "redondeo": null,
+      "origen": [
+        "p05_ipv6.json"
+      ]
+    },
+    "region_2026": {
+      "AR": {
+        "V": 1085,
+        "V_con_ipv6": 415,
+        "pct": 38.2
+      },
+      "BR": {
+        "V": 8771,
+        "V_con_ipv6": 7627,
+        "pct": 87.0
+      },
+      "CL": {
+        "V": 322,
+        "V_con_ipv6": 122,
+        "pct": 37.9
+      },
+      "CO": {
+        "V": 436,
+        "V_con_ipv6": 327,
+        "pct": 75.0
+      },
+      "EC": {
+        "V": 244,
+        "V_con_ipv6": 184,
+        "pct": 75.4
+      },
+      "PE": {
+        "V": 194,
+        "V_con_ipv6": 151,
+        "pct": 77.8
+      },
+      "VE": {
+        "V": 217,
+        "V_con_ipv6": 140,
+        "pct": 64.5
+      },
+      "nota": "region.parquet no trae prefijos: no se filtran bogons por prefijo (diferencia mínima frente a VE)."
+    }
+  },
+  "sedes": {
+    "licencia": "odbl",
+    "nota": {
+      "es": "Sede declarada en el registro, no cobertura. Redes por 100 mil construcciones: cruce con P01 (ODbL).",
+      "en": "Headquarters declared in the registry, not coverage. Networks per 100k structures: join with P01 (ODbL)."
+    },
+    "pct_ciudad_vacia_o_ambigua": 9.7,
+    "por_unidad": [
+      {
+        "unidad": "Amazonas",
+        "estados": [
+          "Amazonas"
+        ],
+        "redes_registradas": 0,
+        "redes_visibles": 0,
+        "visibles_por_100k_construcciones": 0.0
+      },
+      {
+        "unidad": "Anzoátegui",
+        "estados": [
+          "Anzoátegui"
+        ],
+        "redes_registradas": 7,
+        "redes_visibles": 5,
+        "visibles_por_100k_construcciones": 0.76
+      },
+      {
+        "unidad": "Apure",
+        "estados": [
+          "Apure"
+        ],
+        "redes_registradas": 2,
+        "redes_visibles": 2,
+        "visibles_por_100k_construcciones": 0.77
+      },
+      {
+        "unidad": "Aragua",
+        "estados": [
+          "Aragua"
+        ],
+        "redes_registradas": 15,
+        "redes_visibles": 8,
+        "visibles_por_100k_construcciones": 1.56
+      },
+      {
+        "unidad": "Barinas",
+        "estados": [
+          "Barinas"
+        ],
+        "redes_registradas": 5,
+        "redes_visibles": 3,
+        "visibles_por_100k_construcciones": 0.62
+      },
+      {
+        "unidad": "Bolívar",
+        "estados": [
+          "Bolívar"
+        ],
+        "redes_registradas": 7,
+        "redes_visibles": 2,
+        "visibles_por_100k_construcciones": 0.31
+      },
+      {
+        "unidad": "Carabobo",
+        "estados": [
+          "Carabobo"
+        ],
+        "redes_registradas": 27,
+        "redes_visibles": 26,
+        "visibles_por_100k_construcciones": 3.46
+      },
+      {
+        "unidad": "Cojedes",
+        "estados": [
+          "Cojedes"
+        ],
+        "redes_registradas": 1,
+        "redes_visibles": 1,
+        "visibles_por_100k_construcciones": 0.55
+      },
+      {
+        "unidad": "Delta Amacuro",
+        "estados": [
+          "Delta Amacuro"
+        ],
+        "redes_registradas": 0,
+        "redes_visibles": 0,
+        "visibles_por_100k_construcciones": 0.0
+      },
+      {
+        "unidad": "Dependencias Federales",
+        "estados": [
+          "Dependencias Federales"
+        ],
+        "redes_registradas": 0,
+        "redes_visibles": 0,
+        "visibles_por_100k_construcciones": 0.0
+      },
+      {
+        "unidad": "Distrito Capital + Miranda",
+        "estados": [
+          "Distrito Capital",
+          "Miranda"
+        ],
+        "redes_registradas": 117,
+        "redes_visibles": 84,
+        "visibles_por_100k_construcciones": 8.54
+      },
+      {
+        "unidad": "Falcón",
+        "estados": [
+          "Falcón"
+        ],
+        "redes_registradas": 5,
+        "redes_visibles": 5,
+        "visibles_por_100k_construcciones": 1.08
+      },
+      {
+        "unidad": "Guárico",
+        "estados": [
+          "Guárico"
+        ],
+        "redes_registradas": 1,
+        "redes_visibles": 0,
+        "visibles_por_100k_construcciones": 0.0
+      },
+      {
+        "unidad": "La Guaira",
+        "estados": [
+          "La Guaira"
+        ],
+        "redes_registradas": 1,
+        "redes_visibles": 1,
+        "visibles_por_100k_construcciones": 0.85
+      },
+      {
+        "unidad": "Lara",
+        "estados": [
+          "Lara"
+        ],
+        "redes_registradas": 16,
+        "redes_visibles": 13,
+        "visibles_por_100k_construcciones": 1.58
+      },
+      {
+        "unidad": "Monagas",
+        "estados": [
+          "Monagas"
+        ],
+        "redes_registradas": 5,
+        "redes_visibles": 5,
+        "visibles_por_100k_construcciones": 1.18
+      },
+      {
+        "unidad": "Mérida",
+        "estados": [
+          "Mérida"
+        ],
+        "redes_registradas": 8,
+        "redes_visibles": 7,
+        "visibles_por_100k_construcciones": 2.12
+      },
+      {
+        "unidad": "Nueva Esparta",
+        "estados": [
+          "Nueva Esparta"
+        ],
+        "redes_registradas": 2,
+        "redes_visibles": 2,
+        "visibles_por_100k_construcciones": 0.96
+      },
+      {
+        "unidad": "Portuguesa",
+        "estados": [
+          "Portuguesa"
+        ],
+        "redes_registradas": 3,
+        "redes_visibles": 3,
+        "visibles_por_100k_construcciones": 0.67
+      },
+      {
+        "unidad": "Sucre",
+        "estados": [
+          "Sucre"
+        ],
+        "redes_registradas": 4,
+        "redes_visibles": 2,
+        "visibles_por_100k_construcciones": 0.55
+      },
+      {
+        "unidad": "Trujillo",
+        "estados": [
+          "Trujillo"
+        ],
+        "redes_registradas": 6,
+        "redes_visibles": 4,
+        "visibles_por_100k_construcciones": 1.19
+      },
+      {
+        "unidad": "Táchira",
+        "estados": [
+          "Táchira"
+        ],
+        "redes_registradas": 10,
+        "redes_visibles": 6,
+        "visibles_por_100k_construcciones": 1.23
+      },
+      {
+        "unidad": "Yaracuy",
+        "estados": [
+          "Yaracuy"
+        ],
+        "redes_registradas": 2,
+        "redes_visibles": 2,
+        "visibles_por_100k_construcciones": 0.71
+      },
+      {
+        "unidad": "Zulia",
+        "estados": [
+          "Zulia"
+        ],
+        "redes_registradas": 36,
+        "redes_visibles": 26,
+        "visibles_por_100k_construcciones": 1.67
+      }
+    ]
+  },
+  "redes": [
+    {
+      "asn": 3487,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1994
+    },
+    {
+      "asn": 3496,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": true,
+      "anio_asignacion": 1994
+    },
+    {
+      "asn": 3556,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1994
+    },
+    {
+      "asn": 3636,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1994
+    },
+    {
+      "asn": 4209,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1995
+    },
+    {
+      "asn": 4535,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1995
+    },
+    {
+      "asn": 4944,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1995
+    },
+    {
+      "asn": 5005,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1995
+    },
+    {
+      "asn": 6306,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 1996
+    },
+    {
+      "asn": 6545,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1996
+    },
+    {
+      "asn": 7927,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1997
+    },
+    {
+      "asn": 7965,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": true,
+      "anio_asignacion": 1997
+    },
+    {
+      "asn": 8048,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 1997
+    },
+    {
+      "asn": 8053,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 1997
+    },
+    {
+      "asn": 8056,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1997
+    },
+    {
+      "asn": 10293,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 1997
+    },
+    {
+      "asn": 10463,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1997
+    },
+    {
+      "asn": 10624,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1997
+    },
+    {
+      "asn": 11562,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 1998
+    },
+    {
+      "asn": 11694,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 1998
+    },
+    {
+      "asn": 12248,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1999
+    },
+    {
+      "asn": 14231,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 1999
+    },
+    {
+      "asn": 14285,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 1999
+    },
+    {
+      "asn": 16607,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 2000
+    },
+    {
+      "asn": 17205,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 2000
+    },
+    {
+      "asn": 17287,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2000
+    },
+    {
+      "asn": 19033,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 2000
+    },
+    {
+      "asn": 19192,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2000
+    },
+    {
+      "asn": 20297,
+      "ciudad": null,
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 2001
+    },
+    {
+      "asn": 20312,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2001
+    },
+    {
+      "asn": 21826,
+      "ciudad": "Barquisimeto",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2001
+    },
+    {
+      "asn": 21980,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2001
+    },
+    {
+      "asn": 22313,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2001
+    },
+    {
+      "asn": 22726,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2001
+    },
+    {
+      "asn": 23007,
+      "ciudad": "Merida",
+      "unidad": "Mérida",
+      "visible_hoy": true,
+      "anio_asignacion": 2001
+    },
+    {
+      "asn": 26194,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2002
+    },
+    {
+      "asn": 27648,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2002
+    },
+    {
+      "asn": 27686,
+      "ciudad": "Barquisimeto",
+      "unidad": "Lara",
+      "visible_hoy": false,
+      "anio_asignacion": 2003
+    },
+    {
+      "asn": 27717,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2003
+    },
+    {
+      "asn": 27771,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2005
+    },
+    {
+      "asn": 27782,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2005
+    },
+    {
+      "asn": 27794,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2005
+    },
+    {
+      "asn": 27807,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2006
+    },
+    {
+      "asn": 27808,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2006
+    },
+    {
+      "asn": 27862,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2006
+    },
+    {
+      "asn": 27872,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2006
+    },
+    {
+      "asn": 27889,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2007
+    },
+    {
+      "asn": 27890,
+      "ciudad": "Cumana",
+      "unidad": "Sucre",
+      "visible_hoy": false,
+      "anio_asignacion": 2007
+    },
+    {
+      "asn": 27891,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2007
+    },
+    {
+      "asn": 27892,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2007
+    },
+    {
+      "asn": 27893,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2007
+    },
+    {
+      "asn": 27957,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2008
+    },
+    {
+      "asn": 28007,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2008
+    },
+    {
+      "asn": 28012,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2008
+    },
+    {
+      "asn": 28089,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2009
+    },
+    {
+      "asn": 52281,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2010
+    },
+    {
+      "asn": 52285,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2010
+    },
+    {
+      "asn": 52358,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2012
+    },
+    {
+      "asn": 52386,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2012
+    },
+    {
+      "asn": 61461,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2014
+    },
+    {
+      "asn": 61471,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2014
+    },
+    {
+      "asn": 64164,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 64171,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": false,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 262176,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2011
+    },
+    {
+      "asn": 262180,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2011
+    },
+    {
+      "asn": 262203,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2011
+    },
+    {
+      "asn": 263180,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2013
+    },
+    {
+      "asn": 263182,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2013
+    },
+    {
+      "asn": 263223,
+      "ciudad": "Barcelona",
+      "unidad": "Anzoátegui",
+      "visible_hoy": true,
+      "anio_asignacion": 2014
+    },
+    {
+      "asn": 263701,
+      "ciudad": "Cua",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2014
+    },
+    {
+      "asn": 263703,
+      "ciudad": "Merida",
+      "unidad": "Mérida",
+      "visible_hoy": true,
+      "anio_asignacion": 2014
+    },
+    {
+      "asn": 263767,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2015
+    },
+    {
+      "asn": 263771,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2015
+    },
+    {
+      "asn": 263806,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2015
+    },
+    {
+      "asn": 264628,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2015
+    },
+    {
+      "asn": 264660,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2016
+    },
+    {
+      "asn": 264731,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2016
+    },
+    {
+      "asn": 264778,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2016
+    },
+    {
+      "asn": 264837,
+      "ciudad": "La Asuncion",
+      "unidad": "Nueva Esparta",
+      "visible_hoy": true,
+      "anio_asignacion": 2016
+    },
+    {
+      "asn": 264844,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2016
+    },
+    {
+      "asn": 265633,
+      "ciudad": "San Felipe",
+      "unidad": "Yaracuy",
+      "visible_hoy": true,
+      "anio_asignacion": 2017
+    },
+    {
+      "asn": 265641,
+      "ciudad": "Maturin",
+      "unidad": "Monagas",
+      "visible_hoy": true,
+      "anio_asignacion": 2017
+    },
+    {
+      "asn": 265717,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2017
+    },
+    {
+      "asn": 266742,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2018
+    },
+    {
+      "asn": 266751,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2018
+    },
+    {
+      "asn": 266809,
+      "ciudad": "Turmero",
+      "unidad": "Aragua",
+      "visible_hoy": true,
+      "anio_asignacion": 2018
+    },
+    {
+      "asn": 266841,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2018
+    },
+    {
+      "asn": 267693,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2018
+    },
+    {
+      "asn": 267701,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2018
+    },
+    {
+      "asn": 267722,
+      "ciudad": "San Antonio De Los Altos",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2018
+    },
+    {
+      "asn": 267781,
+      "ciudad": "Charallave",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 267783,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 267789,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 267809,
+      "ciudad": "La Morita",
+      "unidad": null,
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 267811,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 267813,
+      "ciudad": "Cua",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 267814,
+      "ciudad": "Ciudad Bolivar",
+      "unidad": "Bolívar",
+      "visible_hoy": false,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 267840,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 267843,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 267888,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 267892,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 267923,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269730,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269732,
+      "ciudad": "Puerto La Cruz",
+      "unidad": "Anzoátegui",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269738,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269741,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269749,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269750,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269771,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269775,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269782,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269788,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269807,
+      "ciudad": "Barquisimeto",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269820,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269827,
+      "ciudad": "Merida",
+      "unidad": "Mérida",
+      "visible_hoy": false,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269829,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269832,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269846,
+      "ciudad": "Guayana",
+      "unidad": "Bolívar",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269859,
+      "ciudad": "San Cristobal",
+      "unidad": "Táchira",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269876,
+      "ciudad": "Maturin",
+      "unidad": "Monagas",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269879,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2019
+    },
+    {
+      "asn": 269891,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 269901,
+      "ciudad": "Coro",
+      "unidad": "Falcón",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 269918,
+      "ciudad": "El Hatillo",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 269920,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 269928,
+      "ciudad": "Guatire",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 269946,
+      "ciudad": "Barquisimeto",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 269974,
+      "ciudad": "La Victoria",
+      "unidad": "Aragua",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 269984,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 270026,
+      "ciudad": "Barquisimeto",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 270042,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 270073,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 271791,
+      "ciudad": "Miranda",
+      "unidad": null,
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 271793,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 271812,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 271813,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 271816,
+      "ciudad": "Guacara",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2020
+    },
+    {
+      "asn": 271855,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271875,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271880,
+      "ciudad": "La Sierrita",
+      "unidad": "Zulia",
+      "visible_hoy": false,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271884,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271899,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271904,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271907,
+      "ciudad": "Cabimas",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271909,
+      "ciudad": "Ojeda",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271917,
+      "ciudad": "Barquisimeto",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271920,
+      "ciudad": "Turmero",
+      "unidad": "Aragua",
+      "visible_hoy": true,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271928,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271939,
+      "ciudad": "Puerto Ordaz",
+      "unidad": "Bolívar",
+      "visible_hoy": true,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271951,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 271994,
+      "ciudad": "Santa Cruz Del Zulia",
+      "unidad": "Zulia",
+      "visible_hoy": false,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 272018,
+      "ciudad": "Acarigua",
+      "unidad": "Portuguesa",
+      "visible_hoy": true,
+      "anio_asignacion": 2021
+    },
+    {
+      "asn": 272048,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272063,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272081,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272092,
+      "ciudad": "Punto Fijo",
+      "unidad": "Falcón",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272100,
+      "ciudad": "Maracay",
+      "unidad": "Aragua",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272102,
+      "ciudad": "Punto Fijo",
+      "unidad": "Falcón",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272118,
+      "ciudad": "Porlamar",
+      "unidad": "Nueva Esparta",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272119,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272122,
+      "ciudad": "Maiquetia",
+      "unidad": "La Guaira",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272134,
+      "ciudad": "San Antonio De Los Altos",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272142,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272809,
+      "ciudad": "Barinas",
+      "unidad": "Barinas",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272814,
+      "ciudad": "Merida",
+      "unidad": "Mérida",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272841,
+      "ciudad": "Maracay",
+      "unidad": "Aragua",
+      "visible_hoy": false,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 272854,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272855,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272857,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272864,
+      "ciudad": "Araure",
+      "unidad": "Portuguesa",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272865,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272871,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272874,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272895,
+      "ciudad": "Bolivariano De Miranda",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272907,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272921,
+      "ciudad": "Maracay",
+      "unidad": "Aragua",
+      "visible_hoy": false,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272924,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2022
+    },
+    {
+      "asn": 272940,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": false,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 272946,
+      "ciudad": "Yaritagua",
+      "unidad": "Yaracuy",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 272951,
+      "ciudad": "Barquisimeto",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 272955,
+      "ciudad": "Barcelona",
+      "unidad": "Anzoátegui",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 272959,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": false,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 272968,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 272993,
+      "ciudad": "Barquisimeto",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273007,
+      "ciudad": "Valera",
+      "unidad": "Trujillo",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273010,
+      "ciudad": "Barcelona",
+      "unidad": "Anzoátegui",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273011,
+      "ciudad": "Sarare",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273024,
+      "ciudad": "Turmero",
+      "unidad": "Aragua",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273029,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273039,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273043,
+      "ciudad": "San Francisco",
+      "unidad": null,
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273058,
+      "ciudad": "Cua",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273069,
+      "ciudad": "Barinas",
+      "unidad": "Barinas",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273090,
+      "ciudad": "Valera",
+      "unidad": "Trujillo",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273093,
+      "ciudad": "Maracay",
+      "unidad": "Aragua",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273100,
+      "ciudad": "El Tigre",
+      "unidad": "Anzoátegui",
+      "visible_hoy": false,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273125,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273144,
+      "ciudad": "Maturin",
+      "unidad": "Monagas",
+      "visible_hoy": true,
+      "anio_asignacion": 2023
+    },
+    {
+      "asn": 273154,
+      "ciudad": "Punta De Mata",
+      "unidad": "Monagas",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273155,
+      "ciudad": "Barquisimeto",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273169,
+      "ciudad": "San Cristobal",
+      "unidad": "Táchira",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273173,
+      "ciudad": "Maturin",
+      "unidad": "Monagas",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273182,
+      "ciudad": "Carupano",
+      "unidad": "Sucre",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273186,
+      "ciudad": "Los Puertos De Altagracia",
+      "unidad": "Zulia",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273197,
+      "ciudad": "Tucacas",
+      "unidad": "Falcón",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273201,
+      "ciudad": "La Victoria",
+      "unidad": "Aragua",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273203,
+      "ciudad": "Turmero",
+      "unidad": "Aragua",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273205,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273206,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273207,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273208,
+      "ciudad": "La Grita",
+      "unidad": "Táchira",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273225,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273837,
+      "ciudad": "Pueblo Nuevo",
+      "unidad": null,
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273843,
+      "ciudad": "Guigue",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273848,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273851,
+      "ciudad": "Turmero",
+      "unidad": "Aragua",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273857,
+      "ciudad": "Ciudad Bolivar",
+      "unidad": "Bolívar",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273863,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273870,
+      "ciudad": "El Pinal",
+      "unidad": "Táchira",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273872,
+      "ciudad": "Bejuma",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273874,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273885,
+      "ciudad": "Guasipati",
+      "unidad": "Bolívar",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273890,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273893,
+      "ciudad": "San Carlos",
+      "unidad": null,
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273903,
+      "ciudad": "Guatire",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273904,
+      "ciudad": "Santa Rita",
+      "unidad": null,
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273931,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273949,
+      "ciudad": "San Cristobal",
+      "unidad": "Táchira",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273958,
+      "ciudad": "La Victoria",
+      "unidad": "Aragua",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273978,
+      "ciudad": "Santa Teresa",
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273990,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273994,
+      "ciudad": "El Vigia",
+      "unidad": "Mérida",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273995,
+      "ciudad": "Valera",
+      "unidad": "Trujillo",
+      "visible_hoy": true,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 273998,
+      "ciudad": "Ocumare Del Tuy",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2024
+    },
+    {
+      "asn": 274022,
+      "ciudad": "Cumana",
+      "unidad": "Sucre",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274028,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274036,
+      "ciudad": "Biruaca",
+      "unidad": "Apure",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274047,
+      "ciudad": "Los Puertos De Altagracia",
+      "unidad": "Zulia",
+      "visible_hoy": false,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274050,
+      "ciudad": "Merida",
+      "unidad": "Mérida",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274058,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274060,
+      "ciudad": "Pueblo Nuevo El Chivo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274062,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274065,
+      "ciudad": "Cabudare",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274092,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274102,
+      "ciudad": "Santa Fe",
+      "unidad": null,
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274109,
+      "ciudad": "Palo Negro",
+      "unidad": "Aragua",
+      "visible_hoy": false,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274117,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274118,
+      "ciudad": "Maracaibo",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274132,
+      "ciudad": "Carrasquero",
+      "unidad": "Zulia",
+      "visible_hoy": false,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274137,
+      "ciudad": "Miranda",
+      "unidad": null,
+      "visible_hoy": false,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274160,
+      "ciudad": "La Grita",
+      "unidad": "Táchira",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274180,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274202,
+      "ciudad": "Guarenas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274203,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274205,
+      "ciudad": "Mene Grande",
+      "unidad": "Zulia",
+      "visible_hoy": false,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274206,
+      "ciudad": "Barquisimeto",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274232,
+      "ciudad": "Trujillo",
+      "unidad": "Trujillo",
+      "visible_hoy": false,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274251,
+      "ciudad": "La Fria",
+      "unidad": "Táchira",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274255,
+      "ciudad": "Quibor",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274279,
+      "ciudad": "Cagua",
+      "unidad": "Aragua",
+      "visible_hoy": false,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274280,
+      "ciudad": "Merida",
+      "unidad": "Mérida",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274285,
+      "ciudad": "Cumana",
+      "unidad": "Sucre",
+      "visible_hoy": false,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274286,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274288,
+      "ciudad": "Guasdualito",
+      "unidad": "Apure",
+      "visible_hoy": true,
+      "anio_asignacion": 2025
+    },
+    {
+      "asn": 274307,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274314,
+      "ciudad": "San Francisco De Yare",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274319,
+      "ciudad": "Guatire",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274321,
+      "ciudad": "Coro",
+      "unidad": "Falcón",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274331,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274332,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274845,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274849,
+      "ciudad": "Ciudad Bolivia",
+      "unidad": "Barinas",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274862,
+      "ciudad": "Valera",
+      "unidad": "Trujillo",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274864,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274871,
+      "ciudad": "El Dorado",
+      "unidad": "Bolívar",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274874,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274886,
+      "ciudad": "Pariaguan",
+      "unidad": "Anzoátegui",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274892,
+      "ciudad": "Puerto Cabello",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274899,
+      "ciudad": "Maracay",
+      "unidad": "Aragua",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274910,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274930,
+      "ciudad": "El Pinal",
+      "unidad": "Táchira",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274944,
+      "ciudad": "Barquisimeto",
+      "unidad": "Lara",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274950,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274954,
+      "ciudad": "El Pinal",
+      "unidad": "Táchira",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274956,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274958,
+      "ciudad": "Rubio",
+      "unidad": "Táchira",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274960,
+      "ciudad": "Moron",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274973,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274974,
+      "ciudad": "Guanare",
+      "unidad": "Portuguesa",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274988,
+      "ciudad": "Pampanito",
+      "unidad": "Trujillo",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274996,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274997,
+      "ciudad": "Tocuyito",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 274999,
+      "ciudad": "Villa Del Rosario",
+      "unidad": "Zulia",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275004,
+      "ciudad": "El Tocuyo",
+      "unidad": "Lara",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275013,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275018,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275029,
+      "ciudad": "Barinas",
+      "unidad": "Barinas",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275045,
+      "ciudad": "Barinas",
+      "unidad": "Barinas",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275046,
+      "ciudad": "Tinaquillo",
+      "unidad": "Cojedes",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275061,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275063,
+      "ciudad": "Caracas",
+      "unidad": "Distrito Capital + Miranda",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275068,
+      "ciudad": "Miranda",
+      "unidad": null,
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275070,
+      "ciudad": "Ojeda",
+      "unidad": "Zulia",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275077,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275091,
+      "ciudad": "El Tigre",
+      "unidad": "Anzoátegui",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275092,
+      "ciudad": "Tucani",
+      "unidad": "Mérida",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275093,
+      "ciudad": "Valle De La Pascua",
+      "unidad": "Guárico",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275095,
+      "ciudad": "Rio Tocuyo",
+      "unidad": "Lara",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275097,
+      "ciudad": "Valencia",
+      "unidad": "Carabobo",
+      "visible_hoy": true,
+      "anio_asignacion": 2026
+    },
+    {
+      "asn": 275114,
+      "ciudad": "El Dorado",
+      "unidad": "Bolívar",
+      "visible_hoy": false,
+      "anio_asignacion": 2026
+    }
+  ],
+  "ficha": "redes/asn/{asn}.json",
+  "validacion": [
+    {
+      "id": "T-R",
+      "que": "LACNIC frente a la NRO (R)",
+      "resultado": "diferencia 0",
+      "veredicto": "verde"
+    },
+    {
+      "id": "T-V1",
+      "que": "RIS frente a RouteViews (V)",
+      "resultado": "Jaccard 1.0, diferencia 0.0",
+      "veredicto": "verde"
+    },
+    {
+      "id": "T-V2",
+      "que": "Rejilla de k y θ (V)",
+      "resultado": "217-218",
+      "veredicto": "verde"
+    },
+    {
+      "id": "T-V3",
+      "que": "Bootstrap de pares (V)",
+      "resultado": "IC95 [217.0, 218.0]",
+      "veredicto": "verde"
+    },
+    {
+      "id": "T-V4",
+      "que": "Ruido diario (30 días)",
+      "resultado": "desvío 2.81 (1.3% de V)",
+      "veredicto": "verde"
+    },
+    {
+      "id": "T-A",
+      "que": "Rejilla de d (A)",
+      "resultado": "195-218 (11.2% del primario)",
+      "veredicto": "amarillo"
+    },
+    {
+      "id": "T-Q5",
+      "que": "Un solo vecino: RIS frente a RouteViews",
+      "resultado": "kappa 0.982, 0.9 puntos",
+      "veredicto": "verde"
+    },
+    {
+      "id": "Q4-bis",
+      "que": "País de registro del espacio IPv4",
+      "resultado": "LACNIC − NRO: 0.0 puntos; rejilla: 0.2 puntos",
+      "veredicto": "verde"
+    },
+    {
+      "id": "Q6",
+      "que": "IPv6",
+      "resultado": "amarillo (sin segunda fuente del lado del usuario)",
+      "veredicto": "amarillo"
+    },
+    {
+      "id": "T-Q7",
+      "que": "Dos codificadores",
+      "resultado": "amarillo (provisional hasta que vuelva la codificación de dos personas)",
+      "veredicto": "amarillo"
+    },
+    {
+      "id": "T-Q8",
+      "que": "Ciudad del registro",
+      "resultado": "9.7% vacía o ambigua",
+      "veredicto": "verde"
+    },
+    {
+      "id": "C1",
+      "que": "Los grandes aparecen",
+      "resultado": "AS8048 y las 10 redes con más espacio, visibles en los dos proyectos",
+      "veredicto": "verde"
+    },
+    {
+      "id": "C2",
+      "que": "Reproducibilidad (3 fotos del corte rehechas de cero)",
+      "resultado": "13 JSON idénticos; distintos: []",
+      "veredicto": "verde"
+    },
+    {
+      "id": "C3",
+      "que": "Prueba hacia atrás (15-jun-2015)",
+      "resultado": "R 76, V 45; visibles no registrados en VE: [14187] (cambio de país de registro)",
+      "veredicto": "verde"
+    }
+  ],
+  "licencia": "ccby_redes",
+  "atribucion": {
+    "ripe_ris": {
+      "enlace": "https://www.ripe.net/ris",
+      "texto": "The RIPE Routing Information Service (RIS) is a RIPE NCC service. With the help of network operators all over the world, RIS employs a globally distributed set of Remote Route Collectors (RRCs), typically located at Internet Exchange Points, to collect and store Internet routing data. Volunteers peer with the RRCs using the BGP protocol and RIS stores the update and withdraw messages. RIS data can be accessed via: - RIPEstat, the \"one-stop shop\" for all available information about Internet number resources. RIPEstat uses individual widgets to display routing and other information; - RIS Live, a real time BGP streaming API allowing server-side filtering of BGP messages by prefix or autonomous system; - RIS Raw Data, available for each route collector, with state dumps and batches of updates made available periodically; - RISwhois, that searches the latest RIS data for details of an IP address using a plaintext \"whois\"-style interface. It is useful when querying RIS data using scripts."
+    },
+    "routeviews": {
+      "enlace": "https://www.routeviews.org",
+      "doi": "10.7264/1y7v-2d90",
+      "texto": "This Product utilizes data provided by RouteViews (www.routeviews.org). Use of this data is subject to the CC BY 4.0 license. With contributions from network operators and volunteers all over the world, RouteViews collects BGP data by direct peering at Internet Exchange Points (IXPs) or multi-hop peering. Data are archived and made publicly available for download at archive.routeviews.org, lg.routeviews.org, and api.routeviews.org."
+    }
+  },
+  "origen": [
+    "p05-redes/output/p05_cifras.json",
+    "p05-redes/output/p05_asn.json",
+    "p05-redes/output/p05_territorio.json",
+    "p05-redes/output/p05_transito.json",
+    "p05-redes/output/p05_concentracion.json",
+    "p05-redes/output/p05_ipv6.json",
+    "p05-redes/output/p05_validacion.json"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

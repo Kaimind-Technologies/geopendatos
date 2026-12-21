@@ -16,6 +16,9 @@ export default function Progress() {
     [num(CIFRAS.gini, 2), s.cifras.gini],
     [rango(CIFRAS.pegadoUrbanoPct, 0, true), s.cifras.pegado],
     [rango(CIFRAS.ods2000_2015, 2), s.cifras.ods],
+    [num(CIFRAS.redesRegistradas), s.cifras.redesRegistradas],
+    [rango(CIFRAS.redesVisibles), s.cifras.redesVisibles],
+    [rango(CIFRAS.redesNacidasDesde2019Pct, 1, true), s.cifras.redesNuevas],
   ];
 
   return (
