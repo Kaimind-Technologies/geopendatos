@@ -1,0 +1,33 @@
+{
+  "asn": 273100,
+  "fecha_asignacion": "2023-10-05",
+  "senal_registro": "sin_bloques",
+  "sede": {
+    "ciudad": "El Tigre",
+    "unidad": "Anzoátegui"
+  },
+  "visible_hoy": false,
+  "visible_ris": false,
+  "visible_routeviews": false,
+  "fraccion_pares": 0.0,
+  "dias_visible_ventana": 0,
+  "dias_ventana": 29,
+  "primera_visibilidad": 2024,
+  "ultima_visibilidad": 2025,
+  "nunca_vista": false,
+  "prefijos": {
+    "ipv4": 0,
+    "ipv6": 0
+  },
+  "espacio_ipv4_24": 0,
+  "anuncia_ipv6": false,
+  "ipv4_solo_registrado_fuera_de_ve": false,
+  "vecinos_aguas_arriba": [],
+  "redes_ve_aguas_abajo": 0,
+  "tipo_provisional": "sin señal de que preste conectividad a terceros",
+  "corte": "2026-12-01",
+  "publicacion": "P05",
+  "licencia": "ccby_redes",
+  "nota": "Sin nombres de organizaciones ni de personas (Cambios al plan 2). La sede es la ciudad declarada en el registro, no la cobertura. 'tipo_provisional' es una heurística del registro y de BGP, pendiente de la codificación de dos personas (Q7).",
+  "origen": "p05-redes/output/p05_asn.json"
+}

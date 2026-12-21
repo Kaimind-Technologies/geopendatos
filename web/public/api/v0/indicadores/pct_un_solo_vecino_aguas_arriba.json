@@ -1,0 +1,40 @@
+{
+  "id": "pct_un_solo_vecino_aguas_arriba",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Redes visibles con un solo vecino aguas arriba observado",
+    "en": "Visible networks with a single observed upstream neighbour"
+  },
+  "valor": 47.5,
+  "rango": [
+    47.0,
+    49.8
+  ],
+  "unidad": "% de las redes visibles",
+  "escala": null,
+  "periodo": "corte: 1 de diciembre de 2026",
+  "estado": "verificada",
+  "nota": {
+    "es": "Cota superior de 'un solo proveedor': los colectores no ven los enlaces de respaldo.",
+    "en": "Upper bound of 'a single provider': collectors do not see backup links."
+  },
+  "fuentes": [
+    "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+    "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+    "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+  ],
+  "metodo": {
+    "es": "El AS inmediatamente anterior al origen en los caminos BGP, visto por al menos 2 routers con tabla completa.",
+    "en": "The AS right before the origin in BGP paths, seen by at least 2 full-table routers."
+  },
+  "pruebas": [
+    "RIS 48.4% y RouteViews 47.5% (kappa 0.982)",
+    "IC del 95%: 47,0-48,4"
+  ],
+  "licencia": "ccby_redes",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.pct_un_solo_vecino_aguas_arriba",
+    "p05-redes/output/p05_transito.json"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

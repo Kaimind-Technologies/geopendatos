@@ -10,3 +10,9 @@ shapely>=2.0
 # Video (P02, P03): textos y grabación dentro de GeoLibre
 pillow>=10.4
 playwright>=1.45
+# P05 (redes): lectura de MRT (BGP) y estadística
+pandas>=2.1
+pybgpkit-parser>=0.25  # lector MRT de BGPKIT (MIT); trae rueda para Windows
+statsmodels>=0.14      # Poisson / binomial negativa
+ruptures>=1.1.10       # quiebres (PELT)
+lifelines>=0.30        # Kaplan-Meier, log-rank, Cox

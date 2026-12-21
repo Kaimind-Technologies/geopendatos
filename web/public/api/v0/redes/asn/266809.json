@@ -1,0 +1,90 @@
+{
+  "asn": 266809,
+  "fecha_asignacion": "2018-05-22",
+  "senal_registro": "allocated",
+  "sede": {
+    "ciudad": "Turmero",
+    "unidad": "Aragua"
+  },
+  "visible_hoy": true,
+  "visible_ris": true,
+  "visible_routeviews": true,
+  "fraccion_pares": 1.0,
+  "dias_visible_ventana": 29,
+  "dias_ventana": 29,
+  "primera_visibilidad": 2019,
+  "ultima_visibilidad": 2026,
+  "nunca_vista": false,
+  "prefijos": {
+    "ipv4": 13,
+    "ipv6": 0
+  },
+  "espacio_ipv4_24": 8,
+  "anuncia_ipv6": false,
+  "ipv4_solo_registrado_fuera_de_ve": false,
+  "vecinos_aguas_arriba": [
+    {
+      "asn": 174,
+      "pais": "US"
+    },
+    {
+      "asn": 1031,
+      "pais": "US"
+    },
+    {
+      "asn": 3303,
+      "pais": "CH"
+    },
+    {
+      "asn": 4230,
+      "pais": "BR"
+    },
+    {
+      "asn": 6939,
+      "pais": "US"
+    },
+    {
+      "asn": 7195,
+      "pais": "CO"
+    },
+    {
+      "asn": 14840,
+      "pais": "BR"
+    },
+    {
+      "asn": 52320,
+      "pais": "CO"
+    },
+    {
+      "asn": 52468,
+      "pais": "PA"
+    },
+    {
+      "asn": 61568,
+      "pais": "BR"
+    },
+    {
+      "asn": 61573,
+      "pais": "BR"
+    },
+    {
+      "asn": 137409,
+      "pais": "AU"
+    },
+    {
+      "asn": 269730,
+      "pais": "VE"
+    },
+    {
+      "asn": 269920,
+      "pais": "VE"
+    }
+  ],
+  "redes_ve_aguas_abajo": 1,
+  "tipo_provisional": "presta conectividad a terceros",
+  "corte": "2026-12-01",
+  "publicacion": "P05",
+  "licencia": "ccby_redes",
+  "nota": "Sin nombres de organizaciones ni de personas (Cambios al plan 2). La sede es la ciudad declarada en el registro, no la cobertura. 'tipo_provisional' es una heurística del registro y de BGP, pendiente de la codificación de dos personas (Q7).",
+  "origen": "p05-redes/output/p05_asn.json"
+}

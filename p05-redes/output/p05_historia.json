@@ -1,0 +1,571 @@
+{
+ "visibles_por_anio": {
+  "2004": {
+   "R_anio": 43,
+   "V_anio": 18,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    15125
+   ],
+   "pares_tabla_completa_v4": 50,
+   "pares_tabla_completa_v6": 2,
+   "fotos": [
+    "rrc00 20040615.0000",
+    "route-views2 20040614.2349"
+   ],
+   "faltan": []
+  },
+  "2005": {
+   "R_anio": 44,
+   "V_anio": 20,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    15125
+   ],
+   "pares_tabla_completa_v4": 45,
+   "pares_tabla_completa_v6": 1,
+   "fotos": [
+    "rrc00 20050615.0000",
+    "route-views2 20050615.0039"
+   ],
+   "faltan": []
+  },
+  "2006": {
+   "R_anio": 47,
+   "V_anio": 21,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    15125
+   ],
+   "pares_tabla_completa_v4": 53,
+   "pares_tabla_completa_v6": 0,
+   "fotos": [
+    "rrc00 20060615.0000",
+    "route-views2 20060615.0037"
+   ],
+   "faltan": []
+  },
+  "2007": {
+   "R_anio": 52,
+   "V_anio": 24,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    15125
+   ],
+   "pares_tabla_completa_v4": 55,
+   "pares_tabla_completa_v6": 2,
+   "fotos": [
+    "rrc00 20070614.2359",
+    "route-views2 20070614.2323"
+   ],
+   "faltan": []
+  },
+  "2008": {
+   "R_anio": 55,
+   "V_anio": 28,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    15125,
+    27917
+   ],
+   "pares_tabla_completa_v4": 52,
+   "pares_tabla_completa_v6": 2,
+   "fotos": [
+    "rrc00 20080614.2359",
+    "route-views2 20080614.2304"
+   ],
+   "faltan": []
+  },
+  "2009": {
+   "R_anio": 56,
+   "V_anio": 29,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    15125,
+    27917
+   ],
+   "pares_tabla_completa_v4": 53,
+   "pares_tabla_completa_v6": 3,
+   "fotos": [
+    "rrc00 20090614.2359",
+    "route-views2 20090615.0000"
+   ],
+   "faltan": []
+  },
+  "2010": {
+   "R_anio": 56,
+   "V_anio": 30,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    15125,
+    27917
+   ],
+   "pares_tabla_completa_v4": 42,
+   "pares_tabla_completa_v6": 3,
+   "fotos": [
+    "rrc00 20100614.2359",
+    "route-views2 20100615.0000"
+   ],
+   "faltan": []
+  },
+  "2011": {
+   "R_anio": 59,
+   "V_anio": 33,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    15125,
+    27917
+   ],
+   "pares_tabla_completa_v4": 50,
+   "pares_tabla_completa_v6": 4,
+   "fotos": [
+    "rrc00 20110615.0000",
+    "route-views2 20110615.0000"
+   ],
+   "faltan": []
+  },
+  "2012": {
+   "R_anio": 63,
+   "V_anio": 37,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    15125,
+    27917
+   ],
+   "pares_tabla_completa_v4": 49,
+   "pares_tabla_completa_v6": 6,
+   "fotos": [
+    "rrc00 20120615.0000",
+    "route-views2 20120615.0000"
+   ],
+   "faltan": []
+  },
+  "2013": {
+   "R_anio": 69,
+   "V_anio": 40,
+   "visibles_no_registrados_ese_anio": [],
+   "pares_tabla_completa_v4": 49,
+   "pares_tabla_completa_v6": 13,
+   "fotos": [
+    "rrc00 20130612.0800",
+    "route-views2 20130615.0000"
+   ],
+   "faltan": []
+  },
+  "2014": {
+   "R_anio": 70,
+   "V_anio": 38,
+   "visibles_no_registrados_ese_anio": [
+    14187
+   ],
+   "pares_tabla_completa_v4": 48,
+   "pares_tabla_completa_v6": 9,
+   "fotos": [
+    "rrc00 20140615.0000",
+    "route-views2 20140615.0000"
+   ],
+   "faltan": []
+  },
+  "2015": {
+   "R_anio": 76,
+   "V_anio": 45,
+   "visibles_no_registrados_ese_anio": [
+    14187
+   ],
+   "pares_tabla_completa_v4": 55,
+   "pares_tabla_completa_v6": 8,
+   "fotos": [
+    "rrc00 20150615.0000",
+    "route-views2 20150615.0000"
+   ],
+   "faltan": []
+  },
+  "2016": {
+   "R_anio": 79,
+   "V_anio": 51,
+   "visibles_no_registrados_ese_anio": [
+    14187
+   ],
+   "pares_tabla_completa_v4": 58,
+   "pares_tabla_completa_v6": 10,
+   "fotos": [
+    "rrc00 20160615.0000",
+    "route-views2 20160615.0000"
+   ],
+   "faltan": []
+  },
+  "2017": {
+   "R_anio": 85,
+   "V_anio": 53,
+   "visibles_no_registrados_ese_anio": [
+    14187,
+    52320
+   ],
+   "pares_tabla_completa_v4": 60,
+   "pares_tabla_completa_v6": 10,
+   "fotos": [
+    "rrc00 20170615.0000",
+    "route-views2 20170615.0000"
+   ],
+   "faltan": []
+  },
+  "2018": {
+   "R_anio": 88,
+   "V_anio": 56,
+   "visibles_no_registrados_ese_anio": [
+    14187,
+    52320
+   ],
+   "pares_tabla_completa_v4": 57,
+   "pares_tabla_completa_v6": 11,
+   "fotos": [
+    "rrc00 20180615.0000",
+    "route-views2 20180615.0000"
+   ],
+   "faltan": []
+  },
+  "2019": {
+   "R_anio": 103,
+   "V_anio": 59,
+   "visibles_no_registrados_ese_anio": [
+    14187,
+    52320
+   ],
+   "pares_tabla_completa_v4": 80,
+   "pares_tabla_completa_v6": 33,
+   "fotos": [
+    "rrc00 20190615.0000",
+    "route-views2 20190615.0000"
+   ],
+   "faltan": []
+  },
+  "2020": {
+   "R_anio": 134,
+   "V_anio": 87,
+   "visibles_no_registrados_ese_anio": [
+    14187,
+    52320
+   ],
+   "pares_tabla_completa_v4": 95,
+   "pares_tabla_completa_v6": 55,
+   "fotos": [
+    "rrc00 20200615.0000",
+    "route-views2 20200615.0000"
+   ],
+   "faltan": []
+  },
+  "2021": {
+   "R_anio": 147,
+   "V_anio": 105,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    52320
+   ],
+   "pares_tabla_completa_v4": 94,
+   "pares_tabla_completa_v6": 57,
+   "fotos": [
+    "rrc00 20210615.0000",
+    "route-views2 20210615.0000"
+   ],
+   "faltan": []
+  },
+  "2022": {
+   "R_anio": 164,
+   "V_anio": 114,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    52320
+   ],
+   "pares_tabla_completa_v4": 84,
+   "pares_tabla_completa_v6": 45,
+   "fotos": [
+    "rrc00 20220615.0000",
+    "route-views2 20220615.0000"
+   ],
+   "faltan": []
+  },
+  "2023": {
+   "R_anio": 189,
+   "V_anio": 132,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    19978,
+    52320
+   ],
+   "pares_tabla_completa_v4": 81,
+   "pares_tabla_completa_v6": 42,
+   "fotos": [
+    "rrc00 20230615.0000",
+    "route-views2 20230615.0000"
+   ],
+   "faltan": []
+  },
+  "2024": {
+   "R_anio": 218,
+   "V_anio": 156,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    15125,
+    19978,
+    52320
+   ],
+   "pares_tabla_completa_v4": 72,
+   "pares_tabla_completa_v6": 37,
+   "fotos": [
+    "rrc00 20240615.0000",
+    "route-views2 20240615.0000"
+   ],
+   "faltan": []
+  },
+  "2025": {
+   "R_anio": 250,
+   "V_anio": 177,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    19978,
+    52320
+   ],
+   "pares_tabla_completa_v4": 62,
+   "pares_tabla_completa_v6": 39,
+   "fotos": [
+    "rrc00 20250615.0000",
+    "route-views2 20250615.0000"
+   ],
+   "faltan": []
+  },
+  "2026": {
+   "R_anio": 284,
+   "V_anio": 197,
+   "visibles_no_registrados_ese_anio": [
+    7908,
+    14187,
+    19978,
+    52320
+   ],
+   "pares_tabla_completa_v4": 58,
+   "pares_tabla_completa_v6": 35,
+   "fotos": [
+    "rrc00 20260615.0000",
+    "route-views2 20260615.0000"
+   ],
+   "faltan": []
+  }
+ },
+ "completitud_fotos": {
+  "reemplazos": [
+   {
+    "colector": "rrc00",
+    "original": "20130615.0000",
+    "reemplazo": "20130612.0800",
+    "max_v4_par": 467650,
+    "max_v6_par": 13107,
+    "razon_v4": 1.0
+   }
+  ],
+  "rrc00_sin_dato_ipv6": [
+   "rrc00 20060615.0000",
+   "rrc00 20130615.0000"
+  ]
+ },
+ "modelo_nuevas": {
+  "anios": [
+   2005,
+   2026
+  ],
+  "modelo": "binomial negativa",
+  "sobredispersion_pearson": 2.018,
+  "cameron_trivedi_p": 0.5584,
+  "cambio_anual_pct": 16.8,
+  "ic95_pct": [
+   13.0,
+   20.8
+  ]
+ },
+ "quiebres_nuevas": {
+  "pelt_bic": [
+   2015,
+   2020
+  ],
+  "binseg_pen2x": [
+   2020
+  ],
+  "pelt_rbf": [
+   2020
+  ],
+  "robustos": [
+   2020
+  ],
+  "penalizacion": 30.575
+ },
+ "quiebres_visibles": {
+  "pelt_bic": [
+   2009,
+   2014,
+   2019,
+   2024
+  ],
+  "binseg_pen2x": [
+   2009,
+   2014,
+   2019,
+   2024
+  ],
+  "pelt_rbf": [
+   2019
+  ],
+  "robustos": [
+   2009,
+   2014,
+   2019,
+   2024
+  ],
+  "penalizacion": 21.538
+ },
+ "regional_2026": {
+  "VE": {
+   "R_nro": 310,
+   "poblacion_wpp_2026": 28633711,
+   "R_por_millon_wpp": 10.83,
+   "V": 217,
+   "V_por_millon_wpp": 7.58,
+   "poblacion_ine_2026_interpolada": 34772892,
+   "poblacion_ine_2025": 34446036,
+   "R_por_millon_rango": [
+    8.91,
+    10.83
+   ],
+   "R_por_millon_ine_2025": 9.0,
+   "V_por_millon_rango": [
+    6.24,
+    7.58
+   ]
+  },
+  "CO": {
+   "R_nro": 623,
+   "poblacion_wpp_2026": 53936226,
+   "R_por_millon_wpp": 11.55,
+   "V": 436,
+   "V_por_millon_wpp": 8.08
+  },
+  "PE": {
+   "R_nro": 273,
+   "poblacion_wpp_2026": 34922148,
+   "R_por_millon_wpp": 7.82,
+   "V": 194,
+   "V_por_millon_wpp": 5.56
+  },
+  "EC": {
+   "R_nro": 299,
+   "poblacion_wpp_2026": 18444506,
+   "R_por_millon_wpp": 16.21,
+   "V": 244,
+   "V_por_millon_wpp": 13.23
+  },
+  "CL": {
+   "R_nro": 458,
+   "poblacion_wpp_2026": 19945850,
+   "R_por_millon_wpp": 22.96,
+   "V": 322,
+   "V_por_millon_wpp": 16.14
+  },
+  "AR": {
+   "R_nro": 1364,
+   "poblacion_wpp_2026": 46003734,
+   "R_por_millon_wpp": 29.65,
+   "V": 1085,
+   "V_por_millon_wpp": 23.59
+  },
+  "BR": {
+   "R_nro": 9191,
+   "poblacion_wpp_2026": 213562666,
+   "R_por_millon_wpp": 43.04,
+   "V": 8771,
+   "V_por_millon_wpp": 41.07
+  }
+ },
+ "Q3_supervivencia": {
+  "cohortes": {
+   "2004-2009": {
+    "n": 19,
+    "eventos": 17,
+    "mediana_anios_hasta_visible": 1.0,
+    "pct_visible_al_anio_1": 63.2,
+    "pct_visible_al_anio_2": 63.2
+   },
+   "2010-2015": {
+    "n": 20,
+    "eventos": 17,
+    "mediana_anios_hasta_visible": 1.0,
+    "pct_visible_al_anio_1": 55.0,
+    "pct_visible_al_anio_2": 75.0
+   },
+   "2016-2020": {
+    "n": 64,
+    "eventos": 63,
+    "mediana_anios_hasta_visible": 1.0,
+    "pct_visible_al_anio_1": 81.2,
+    "pct_visible_al_anio_2": 89.1
+   },
+   "2021-2026": {
+    "n": 177,
+    "eventos": 131,
+    "mediana_anios_hasta_visible": 1.0,
+    "pct_visible_al_anio_1": 65.0,
+    "pct_visible_al_anio_2": 74.6
+   }
+  },
+  "logrank_p": 0.0456,
+  "n": 280,
+  "vida_visible": {
+   "n": 228,
+   "dejaron_de_verse": 29,
+   "pct_sigue_a_5_anios": 89.7
+  },
+  "dormidos_nunca_vistos_en_fotos_anuales_ni_corte": 67,
+  "dormidos": 67,
+  "dormidos_por_k": {
+   "1par": 67,
+   "0.05": 67,
+   "0.1": 67,
+   "0.25": 67,
+   "0.5": 67
+  },
+  "dormidos_rango_zona_k": [
+   67,
+   67
+  ],
+  "dormidos_bootstrap_pares_corte": {
+   "B": 2000,
+   "ic95": [
+    67.0,
+    67.0
+   ],
+   "min": 67,
+   "max": 67
+  },
+  "dormidos_vistos_solo_en_la_ventana": [],
+  "ventana_usada": true,
+  "nota": "resolución anual: los dormidos son una cota superior"
+ },
+ "prueba_2015": {
+  "R_2015": 76,
+  "V_2015": 45,
+  "visibles_no_registrados_VE_en_2015": [
+   14187
+  ]
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "advertencia": "Solo BGP: anunciar un prefijo IPv6 no dice cuántos usuarios navegan por IPv6.",
+ "semaforo": "amarillo (sin segunda fuente del lado del usuario)",
+ "colectores_faltantes": [],
+ "rejilla": {
+  "theta=0.8|k=1par": {
+   "V_con_ipv6": 142,
+   "pct": 65.4
+  },
+  "theta=0.8|k=0.05": {
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "theta=0.8|k=0.1": {
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "theta=0.8|k=0.25": {
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "theta=0.8|k=0.5": {
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "theta=0.9|k=1par": {
+   "V_con_ipv6": 142,
+   "pct": 65.4
+  },
+  "theta=0.9|k=0.05": {
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "theta=0.9|k=0.1": {
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "theta=0.9|k=0.25": {
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "theta=0.9|k=0.5": {
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "theta=0.95|k=1par": {
+   "V_con_ipv6": 142,
+   "pct": 65.4
+  },
+  "theta=0.95|k=0.05": {
+   "V_con_ipv6": 141,
+   "pct": 65.0
+  },
+  "theta=0.95|k=0.1": {
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "theta=0.95|k=0.25": {
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "theta=0.95|k=0.5": {
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  }
+ },
+ "pct_rango_zona": [
+  64.5,
+  65.0
+ ],
+ "primario": {
+  "V": 217,
+  "V_con_ipv6": 140,
+  "pct": 64.5,
+  "pares_ipv6_tabla_completa": 119
+ },
+ "bootstrap_pares": {
+  "B": 2000,
+  "ic95_pct": [
+   64.5,
+   64.5
+  ]
+ },
+ "ris_vs_routeviews": {
+  "RIS": {
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "RouteViews": {
+   "V_con_ipv6": 141,
+   "pct": 65.0
+  },
+  "diferencia_puntos": 0.5
+ },
+ "registro_a_anuncio": {
+  "organizaciones_R": 300,
+  "con_bloque_ipv6_registrado": 237,
+  "pct": 79.0,
+  "anuncian_ipv6_visible": 139,
+  "pct_de_las_que_tienen_bloque": 56.5,
+  "anuncian_sin_bloque_propio_registrado": 5,
+  "nota": "Una red puede anunciar IPv6 de otra organización o de un bloque registrado fuera de Venezuela."
+ },
+ "serie_anual": {
+  "2004": {
+   "V": 18,
+   "V_con_ipv6": 0,
+   "pct": 0.0,
+   "pares_ipv6_tabla_completa": 2
+  },
+  "2005": {
+   "V": 20,
+   "V_con_ipv6": 1,
+   "pct": 5.0,
+   "pares_ipv6_tabla_completa": 1
+  },
+  "2006": {
+   "V": 21,
+   "V_con_ipv6": null,
+   "pct": null,
+   "pares_ipv6_tabla_completa": 0,
+   "sin_dato_ipv6": true
+  },
+  "2007": {
+   "V": 24,
+   "V_con_ipv6": 2,
+   "pct": 8.3,
+   "pares_ipv6_tabla_completa": 2
+  },
+  "2008": {
+   "V": 28,
+   "V_con_ipv6": 8,
+   "pct": 28.6,
+   "pares_ipv6_tabla_completa": 2
+  },
+  "2009": {
+   "V": 29,
+   "V_con_ipv6": 4,
+   "pct": 13.8,
+   "pares_ipv6_tabla_completa": 3
+  },
+  "2010": {
+   "V": 30,
+   "V_con_ipv6": 4,
+   "pct": 13.3,
+   "pares_ipv6_tabla_completa": 3
+  },
+  "2011": {
+   "V": 33,
+   "V_con_ipv6": 7,
+   "pct": 21.2,
+   "pares_ipv6_tabla_completa": 4
+  },
+  "2012": {
+   "V": 37,
+   "V_con_ipv6": 9,
+   "pct": 24.3,
+   "pares_ipv6_tabla_completa": 6
+  },
+  "2013": {
+   "V": 40,
+   "V_con_ipv6": 14,
+   "pct": 35.0,
+   "pares_ipv6_tabla_completa": 13
+  },
+  "2014": {
+   "V": 38,
+   "V_con_ipv6": 14,
+   "pct": 36.8,
+   "pares_ipv6_tabla_completa": 9
+  },
+  "2015": {
+   "V": 45,
+   "V_con_ipv6": 17,
+   "pct": 37.8,
+   "pares_ipv6_tabla_completa": 8
+  },
+  "2016": {
+   "V": 51,
+   "V_con_ipv6": 21,
+   "pct": 41.2,
+   "pares_ipv6_tabla_completa": 10
+  },
+  "2017": {
+   "V": 53,
+   "V_con_ipv6": 21,
+   "pct": 39.6,
+   "pares_ipv6_tabla_completa": 10
+  },
+  "2018": {
+   "V": 56,
+   "V_con_ipv6": 23,
+   "pct": 41.1,
+   "pares_ipv6_tabla_completa": 11
+  },
+  "2019": {
+   "V": 59,
+   "V_con_ipv6": 18,
+   "pct": 30.5,
+   "pares_ipv6_tabla_completa": 33
+  },
+  "2020": {
+   "V": 87,
+   "V_con_ipv6": 22,
+   "pct": 25.3,
+   "pares_ipv6_tabla_completa": 55
+  },
+  "2021": {
+   "V": 105,
+   "V_con_ipv6": 30,
+   "pct": 28.6,
+   "pares_ipv6_tabla_completa": 57
+  },
+  "2022": {
+   "V": 114,
+   "V_con_ipv6": 40,
+   "pct": 35.1,
+   "pares_ipv6_tabla_completa": 45
+  },
+  "2023": {
+   "V": 132,
+   "V_con_ipv6": 55,
+   "pct": 41.7,
+   "pares_ipv6_tabla_completa": 42
+  },
+  "2024": {
+   "V": 156,
+   "V_con_ipv6": 74,
+   "pct": 47.4,
+   "pares_ipv6_tabla_completa": 37
+  },
+  "2025": {
+   "V": 177,
+   "V_con_ipv6": 98,
+   "pct": 55.4,
+   "pares_ipv6_tabla_completa": 39
+  },
+  "2026": {
+   "V": 197,
+   "V_con_ipv6": 122,
+   "pct": 61.9,
+   "pares_ipv6_tabla_completa": 35
+  }
+ },
+ "region": {
+  "AR": {
+   "V": 1085,
+   "V_con_ipv6": 415,
+   "pct": 38.2
+  },
+  "BR": {
+   "V": 8771,
+   "V_con_ipv6": 7627,
+   "pct": 87.0
+  },
+  "CL": {
+   "V": 322,
+   "V_con_ipv6": 122,
+   "pct": 37.9
+  },
+  "CO": {
+   "V": 436,
+   "V_con_ipv6": 327,
+   "pct": 75.0
+  },
+  "EC": {
+   "V": 244,
+   "V_con_ipv6": 184,
+   "pct": 75.4
+  },
+  "PE": {
+   "V": 194,
+   "V_con_ipv6": 151,
+   "pct": 77.8
+  },
+  "VE": {
+   "V": 217,
+   "V_con_ipv6": 140,
+   "pct": 64.5
+  },
+  "nota": "region.parquet no trae prefijos: no se filtran bogons por prefijo (diferencia mínima frente a VE)."
+ }
+}

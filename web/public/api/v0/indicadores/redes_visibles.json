@@ -1,0 +1,43 @@
+{
+  "id": "redes_visibles",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Redes propias que se ven hoy en internet",
+    "en": "Own networks visible on the internet today"
+  },
+  "valor": 217,
+  "rango": [
+    217,
+    218
+  ],
+  "unidad": "ASN",
+  "escala": null,
+  "periodo": "corte: 1 de diciembre de 2026",
+  "estado": "verificada",
+  "nota": {
+    "es": "Redondeado: unas 220.",
+    "en": "Rounded: about 220."
+  },
+  "fuentes": [
+    "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+    "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+    "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+  ],
+  "metodo": {
+    "es": "ASN registrados que originan al menos un prefijo visto por el 10% o más de los routers con tabla completa de RIPE RIS y RouteViews (10 colectores).",
+    "en": "Registered ASNs originating at least one prefix seen by 10% or more of the full-table routers of RIPE RIS and RouteViews."
+  },
+  "pruebas": [
+    "RIS 217 y RouteViews 217 (Jaccard 1.0); rejilla k × θ; bootstrap de pares (B = 2.000)",
+    "IC del 95%: 217,0-218,0"
+  ],
+  "licencia": "ccby_redes",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.redes_visibles",
+    "p05-redes/output/p05_visibilidad.json#embudo_corte",
+    "p05-redes/output/p05_visibilidad.json#T_V1_ris_vs_routeviews",
+    "p05-redes/output/p05_visibilidad.json#T_V2_rejilla",
+    "p05-redes/output/p05_visibilidad.json#T_V3_bootstrap"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

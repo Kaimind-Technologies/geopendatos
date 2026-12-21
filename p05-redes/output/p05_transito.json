@@ -1,0 +1,152 @@
+{
+ "advertencia": "'Un solo vecino aguas arriba observado' es una cota superior de 'un solo proveedor': los colectores no ven bien los enlaces de respaldo.",
+ "pares_tabla_completa": 271,
+ "colectores_faltantes": [],
+ "por_umbral": {
+  "1par": {
+   "con_vecino_observado": 217,
+   "sin_vecino_observado": 0,
+   "un_solo_vecino": 102,
+   "pct_un_solo_vecino": 47.0,
+   "solo_vecinos_venezolanos": 154,
+   "pct_solo_vecinos_venezolanos": 71.0
+  },
+  "2pares": {
+   "con_vecino_observado": 217,
+   "sin_vecino_observado": 0,
+   "un_solo_vecino": 103,
+   "pct_un_solo_vecino": 47.5,
+   "solo_vecinos_venezolanos": 154,
+   "pct_solo_vecinos_venezolanos": 71.0
+  },
+  "5pct": {
+   "con_vecino_observado": 217,
+   "sin_vecino_observado": 0,
+   "un_solo_vecino": 108,
+   "pct_un_solo_vecino": 49.8,
+   "solo_vecinos_venezolanos": 157,
+   "pct_solo_vecinos_venezolanos": 72.4
+  },
+  "10pct": {
+   "con_vecino_observado": 217,
+   "sin_vecino_observado": 0,
+   "un_solo_vecino": 108,
+   "pct_un_solo_vecino": 49.8,
+   "solo_vecinos_venezolanos": 157,
+   "pct_solo_vecinos_venezolanos": 72.4
+  }
+ },
+ "primario": {
+  "con_vecino_observado": 217,
+  "sin_vecino_observado": 0,
+  "un_solo_vecino": 103,
+  "pct_un_solo_vecino": 47.5,
+  "solo_vecinos_venezolanos": 154,
+  "pct_solo_vecinos_venezolanos": 71.0
+ },
+ "bootstrap_pct_un_solo_vecino": {
+  "B": 2000,
+  "ic95": [
+   47.0,
+   48.4
+  ]
+ },
+ "T_Q5_ris_vs_routeviews": {
+  "asn_con_vecino_en_ambos": 217,
+  "kappa": 0.982,
+  "pct_un_solo_vecino_ris": 48.4,
+  "pct_un_solo_vecino_routeviews": 47.5,
+  "diferencia_puntos": 0.9,
+  "veredicto": "verde"
+ },
+ "salidas_al_exterior": {
+  "espacio_v4_24_total": 25952,
+  "as_extranjeros_distintos_como_primera_salida": 66,
+  "con_al_menos_1pct": 8,
+  "hhi_dependencia": 2333.6,
+  "top10": [
+   {
+    "asn": 23520,
+    "pais": "US",
+    "pct_espacio_ve": 40.85
+   },
+   {
+    "asn": 394684,
+    "pais": "US",
+    "pct_espacio_ve": 21.31
+   },
+   {
+    "asn": 52320,
+    "pais": "CO",
+    "pct_espacio_ve": 10.6
+   },
+   {
+    "asn": 6762,
+    "pais": "IT",
+    "pct_espacio_ve": 5.99
+   },
+   {
+    "asn": 6939,
+    "pais": "US",
+    "pct_espacio_ve": 5.11
+   },
+   {
+    "asn": 18678,
+    "pais": "CO",
+    "pct_espacio_ve": 4.12
+   },
+   {
+    "asn": 174,
+    "pais": "US",
+    "pct_espacio_ve": 2.98
+   },
+   {
+    "asn": 19978,
+    "pais": "AR",
+    "pct_espacio_ve": 2.82
+   },
+   {
+    "asn": 1299,
+    "pais": "SE",
+    "pct_espacio_ve": 0.82
+   },
+   {
+    "asn": 6461,
+    "pais": "US",
+    "pct_espacio_ve": 0.64
+   }
+  ],
+  "pct_sin_as_extranjero_en_el_camino": 0.0,
+  "paises_de_primera_salida": {
+   "US": 73.28,
+   "CO": 15.18,
+   "IT": 6.03,
+   "AR": 2.82,
+   "SE": 0.82,
+   "ES": 0.62,
+   "BR": 0.38,
+   "UY": 0.19,
+   "CH": 0.12,
+   "AU": 0.09,
+   "LU": 0.08,
+   "PA": 0.08,
+   "SG": 0.05,
+   "DO": 0.05,
+   "AO": 0.04,
+   "FR": 0.03,
+   "CL": 0.03,
+   "AE": 0.03,
+   "HK": 0.03,
+   "DE": 0.02,
+   "CA": 0.02,
+   "LK": 0.01,
+   "PR": 0.01,
+   "IN": 0.0
+  }
+ },
+ "vecinos_directos": {
+  "adyacencias_con_extranjeros": 207,
+  "adyacencias_con_venezolanos": 299,
+  "as_extranjeros_vecinos_directos": 56
+ }
+}

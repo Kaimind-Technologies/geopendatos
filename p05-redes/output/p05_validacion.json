@@ -1,0 +1,89 @@
+{
+ "corte": "2026-12-01",
+ "pruebas": [
+  {
+   "id": "T-R",
+   "que": "LACNIC frente a la NRO (R)",
+   "resultado": "diferencia 0",
+   "veredicto": "verde"
+  },
+  {
+   "id": "T-V1",
+   "que": "RIS frente a RouteViews (V)",
+   "resultado": "Jaccard 1.0, diferencia 0.0",
+   "veredicto": "verde"
+  },
+  {
+   "id": "T-V2",
+   "que": "Rejilla de k y θ (V)",
+   "resultado": "217-218",
+   "veredicto": "verde"
+  },
+  {
+   "id": "T-V3",
+   "que": "Bootstrap de pares (V)",
+   "resultado": "IC95 [217.0, 218.0]",
+   "veredicto": "verde"
+  },
+  {
+   "id": "T-V4",
+   "que": "Ruido diario (30 días)",
+   "resultado": "desvío 2.81 (1.3% de V)",
+   "veredicto": "verde"
+  },
+  {
+   "id": "T-A",
+   "que": "Rejilla de d (A)",
+   "resultado": "195-218 (11.2% del primario)",
+   "veredicto": "amarillo"
+  },
+  {
+   "id": "T-Q5",
+   "que": "Un solo vecino: RIS frente a RouteViews",
+   "resultado": "kappa 0.982, 0.9 puntos",
+   "veredicto": "verde"
+  },
+  {
+   "id": "Q4-bis",
+   "que": "País de registro del espacio IPv4",
+   "resultado": "LACNIC − NRO: 0.0 puntos; rejilla: 0.2 puntos",
+   "veredicto": "verde"
+  },
+  {
+   "id": "Q6",
+   "que": "IPv6",
+   "resultado": "amarillo (sin segunda fuente del lado del usuario)",
+   "veredicto": "amarillo"
+  },
+  {
+   "id": "T-Q7",
+   "que": "Dos codificadores",
+   "resultado": "amarillo (provisional hasta que vuelva la codificación de dos personas)",
+   "veredicto": "amarillo"
+  },
+  {
+   "id": "T-Q8",
+   "que": "Ciudad del registro",
+   "resultado": "9.7% vacía o ambigua",
+   "veredicto": "verde"
+  },
+  {
+   "id": "C1",
+   "que": "Los grandes aparecen",
+   "resultado": "AS8048 y las 10 redes con más espacio, visibles en los dos proyectos",
+   "veredicto": "verde"
+  },
+  {
+   "id": "C2",
+   "que": "Reproducibilidad (3 fotos del corte rehechas de cero)",
+   "resultado": "13 JSON idénticos; distintos: []",
+   "veredicto": "verde"
+  },
+  {
+   "id": "C3",
+   "que": "Prueba hacia atrás (15-jun-2015)",
+   "resultado": "R 76, V 45; visibles no registrados en VE: [14187] (cambio de país de registro)",
+   "veredicto": "verde"
+  }
+ ]
+}

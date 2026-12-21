@@ -1,0 +1,46 @@
+{
+  "asn": 272864,
+  "fecha_asignacion": "2022-09-09",
+  "senal_registro": "allocated",
+  "sede": {
+    "ciudad": "Araure",
+    "unidad": "Portuguesa"
+  },
+  "visible_hoy": true,
+  "visible_ris": true,
+  "visible_routeviews": true,
+  "fraccion_pares": 1.0,
+  "dias_visible_ventana": 29,
+  "dias_ventana": 29,
+  "primera_visibilidad": 2023,
+  "ultima_visibilidad": 2026,
+  "nunca_vista": false,
+  "prefijos": {
+    "ipv4": 5,
+    "ipv6": 4
+  },
+  "espacio_ipv4_24": 4,
+  "anuncia_ipv6": true,
+  "ipv4_solo_registrado_fuera_de_ve": true,
+  "vecinos_aguas_arriba": [
+    {
+      "asn": 21826,
+      "pais": "VE"
+    },
+    {
+      "asn": 27717,
+      "pais": "VE"
+    },
+    {
+      "asn": 394684,
+      "pais": "US"
+    }
+  ],
+  "redes_ve_aguas_abajo": 0,
+  "tipo_provisional": "presta conectividad a terceros",
+  "corte": "2026-12-01",
+  "publicacion": "P05",
+  "licencia": "ccby_redes",
+  "nota": "Sin nombres de organizaciones ni de personas (Cambios al plan 2). La sede es la ciudad declarada en el registro, no la cobertura. 'tipo_provisional' es una heurística del registro y de BGP, pendiente de la codificación de dos personas (Q7).",
+  "origen": "p05-redes/output/p05_asn.json"
+}

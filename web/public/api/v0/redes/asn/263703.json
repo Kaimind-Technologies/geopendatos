@@ -1,0 +1,78 @@
+{
+  "asn": 263703,
+  "fecha_asignacion": "2014-11-13",
+  "senal_registro": "allocated",
+  "sede": {
+    "ciudad": "Merida",
+    "unidad": "Mérida"
+  },
+  "visible_hoy": true,
+  "visible_ris": true,
+  "visible_routeviews": true,
+  "fraccion_pares": 1.0,
+  "dias_visible_ventana": 29,
+  "dias_ventana": 29,
+  "primera_visibilidad": 2015,
+  "ultima_visibilidad": 2026,
+  "nunca_vista": false,
+  "prefijos": {
+    "ipv4": 105,
+    "ipv6": 79
+  },
+  "espacio_ipv4_24": 104,
+  "anuncia_ipv6": true,
+  "ipv4_solo_registrado_fuera_de_ve": false,
+  "vecinos_aguas_arriba": [
+    {
+      "asn": 1031,
+      "pais": "US"
+    },
+    {
+      "asn": 1299,
+      "pais": "SE"
+    },
+    {
+      "asn": 3303,
+      "pais": "CH"
+    },
+    {
+      "asn": 6057,
+      "pais": "UY"
+    },
+    {
+      "asn": 18678,
+      "pais": "CO"
+    },
+    {
+      "asn": 19978,
+      "pais": "AR"
+    },
+    {
+      "asn": 22356,
+      "pais": "BR"
+    },
+    {
+      "asn": 23520,
+      "pais": "US"
+    },
+    {
+      "asn": 52320,
+      "pais": "CO"
+    },
+    {
+      "asn": 199524,
+      "pais": "LU"
+    },
+    {
+      "asn": 394684,
+      "pais": "US"
+    }
+  ],
+  "redes_ve_aguas_abajo": 61,
+  "tipo_provisional": "presta conectividad a terceros",
+  "corte": "2026-12-01",
+  "publicacion": "P05",
+  "licencia": "ccby_redes",
+  "nota": "Sin nombres de organizaciones ni de personas (Cambios al plan 2). La sede es la ciudad declarada en el registro, no la cobertura. 'tipo_provisional' es una heurística del registro y de BGP, pendiente de la codificación de dos personas (Q7).",
+  "origen": "p05-redes/output/p05_asn.json"
+}

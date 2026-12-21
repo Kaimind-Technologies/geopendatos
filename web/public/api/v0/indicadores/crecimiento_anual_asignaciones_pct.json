@@ -1,0 +1,35 @@
+{
+  "id": "crecimiento_anual_asignaciones_pct",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Ritmo de crecimiento de las nuevas redes registradas",
+    "en": "Growth rate of new network registrations"
+  },
+  "valor": 16.8,
+  "rango": null,
+  "unidad": "% por año",
+  "escala": null,
+  "periodo": "2005-2026",
+  "estado": "verificada",
+  "nota": {
+    "es": "El quiebre coincide con el agotamiento de IPv4 en LACNIC (agosto de 2020). Coincidir no es causalidad.",
+    "en": "The break coincides with IPv4 exhaustion at LACNIC (August 2020). Coinciding is not causation."
+  },
+  "fuentes": [
+    "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+  ],
+  "metodo": {
+    "es": "Modelo binomial negativo con tendencia log-lineal sobre las nuevas asignaciones por año (2005-2026). Quiebre robusto en 2020 (tres métodos de detección coinciden).",
+    "en": "Negative binomial model with a log-linear trend on new assignments per year (2005-2026). Robust break in 2020 (three detection methods agree)."
+  },
+  "pruebas": [
+    "Modelo binomial negativa sobre las nuevas asignaciones 2005-2026",
+    "IC del 95%: 13,0-20,8"
+  ],
+  "licencia": "ccby_redes",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.crecimiento_anual_asignaciones_pct",
+    "p05-redes/output/p05_historia.json#modelo_nuevas"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

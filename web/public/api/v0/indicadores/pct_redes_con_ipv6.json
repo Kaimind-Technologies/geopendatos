@@ -1,0 +1,39 @@
+{
+  "id": "pct_redes_con_ipv6",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Redes visibles que anuncian IPv6",
+    "en": "Visible networks announcing IPv6"
+  },
+  "valor": 64.5,
+  "rango": [
+    64.5,
+    65.0
+  ],
+  "unidad": "% de las redes visibles",
+  "escala": null,
+  "periodo": "corte: 1 de diciembre de 2026",
+  "estado": "con_advertencia",
+  "nota": {
+    "es": "Solo BGP: anunciar IPv6 no dice cuántos usuarios lo usan.",
+    "en": "BGP only: announcing IPv6 says nothing about how many users use it."
+  },
+  "fuentes": [
+    "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+    "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+    "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+  ],
+  "metodo": {
+    "es": "Redes visibles que originan al menos un prefijo IPv6 visto por el 10% de los routers IPv6 con tabla completa.",
+    "en": "Visible networks originating at least one IPv6 prefix seen by 10% of full-table IPv6 routers."
+  },
+  "pruebas": [
+    "RIS frente a RouteViews: 0.5 puntos; sin fuente del lado del usuario"
+  ],
+  "licencia": "ccby_redes",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.pct_redes_con_ipv6",
+    "p05-redes/output/p05_ipv6.json"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

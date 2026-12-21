@@ -1,0 +1,26 @@
+{
+ "prueba": "PLAN §5.2: 3 fotos del corte fuera de la caché, bajadas y procesadas de nuevo, y todo rehecho",
+ "semilla": 2026,
+ "fotos_rehechas": [
+  "route-views.flix 20261201.0000",
+  "route-views.peru 20261201.0000",
+  "rrc15 20261201.0000"
+ ],
+ "json_identicos": [
+  "p05_asn.json",
+  "p05_capas.json",
+  "p05_cifras.json",
+  "p05_clasificacion.json",
+  "p05_concentracion.json",
+  "p05_historia.json",
+  "p05_ipv6.json",
+  "p05_registro.json",
+  "p05_series.json",
+  "p05_territorio.json",
+  "p05_transito.json",
+  "p05_validacion.json",
+  "p05_visibilidad.json"
+ ],
+ "json_distintos": [],
+ "veredicto": "verde"
+}

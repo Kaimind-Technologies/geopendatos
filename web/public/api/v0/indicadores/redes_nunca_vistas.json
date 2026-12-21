@@ -1,0 +1,40 @@
+{
+  "id": "redes_nunca_vistas",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Redes registradas que nunca se vieron en BGP",
+    "en": "Registered networks never seen in BGP"
+  },
+  "valor": 67,
+  "rango": [
+    67,
+    67
+  ],
+  "unidad": "ASN",
+  "escala": null,
+  "periodo": "2004-2026",
+  "estado": "con_advertencia",
+  "nota": {
+    "es": "Cota superior: con fotos anuales, una red que vivió menos de un año puede no aparecer.",
+    "en": "Upper bound: with yearly snapshots, a network that lived less than a year may not show up."
+  },
+  "fuentes": [
+    "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+    "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+    "LACNIC, archivo delegated-lacnic-extended del corte y archivos diarios del 15 de junio de 2004 a 2026"
+  ],
+  "metodo": {
+    "es": "Registradas al corte y nunca vistas: ni en las fotos anuales (2004-2026), ni el día del corte, ni en los 30 días previos.",
+    "en": "Registered on the snapshot date and never seen: not in yearly snapshots (2004-2026), on the snapshot day or in the previous 30 days."
+  },
+  "pruebas": [
+    "Ni en las 23 fotos anuales. ni en el corte. ni en los 29 días; igual con todo k y en las 2.000 réplicas",
+    "IC del 95%: 67,0-67,0"
+  ],
+  "licencia": "ccby_redes",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.redes_nunca_vistas",
+    "p05-redes/output/p05_historia.json#Q3_supervivencia"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}

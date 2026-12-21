@@ -1,0 +1,467 @@
+{
+ "cobertura": {
+  "R": 310,
+  "asignados": 280,
+  "vacias": 20,
+  "ambiguas": 10,
+  "pct_dudoso_R": 9.7,
+  "pct_dudoso_V": 4.6,
+  "umbral_pct": 20,
+  "se_descarta": false
+ },
+ "advertencia": "La ciudad del registro es la sede declarada de la organización, no la cobertura de la red.",
+ "unidades": [
+  {
+   "unidad": "Amazonas",
+   "estados": [
+    "Amazonas"
+   ],
+   "asn_R": 0,
+   "asn_V": 0,
+   "construcciones_P01": 73423,
+   "poblacion_censo_2011": 146480,
+   "poblacion_ghs_pop_2010": 151737,
+   "asn_V_por_100k_construcciones": 0.0
+  },
+  {
+   "unidad": "Anzoátegui",
+   "estados": [
+    "Anzoátegui"
+   ],
+   "asn_R": 7,
+   "asn_V": 5,
+   "construcciones_P01": 657925,
+   "poblacion_censo_2011": 1469747,
+   "poblacion_ghs_pop_2010": 1472046,
+   "asn_V_por_100k_construcciones": 0.76
+  },
+  {
+   "unidad": "Apure",
+   "estados": [
+    "Apure"
+   ],
+   "asn_R": 2,
+   "asn_V": 2,
+   "construcciones_P01": 260652,
+   "poblacion_censo_2011": 459025,
+   "poblacion_ghs_pop_2010": 489684,
+   "asn_V_por_100k_construcciones": 0.77
+  },
+  {
+   "unidad": "Aragua",
+   "estados": [
+    "Aragua"
+   ],
+   "asn_R": 15,
+   "asn_V": 8,
+   "construcciones_P01": 513191,
+   "poblacion_censo_2011": 1630308,
+   "poblacion_ghs_pop_2010": 1862636,
+   "asn_V_por_100k_construcciones": 1.56
+  },
+  {
+   "unidad": "Barinas",
+   "estados": [
+    "Barinas"
+   ],
+   "asn_R": 5,
+   "asn_V": 3,
+   "construcciones_P01": 484271,
+   "poblacion_censo_2011": 816264,
+   "poblacion_ghs_pop_2010": 829679,
+   "asn_V_por_100k_construcciones": 0.62
+  },
+  {
+   "unidad": "Bolívar",
+   "estados": [
+    "Bolívar"
+   ],
+   "asn_R": 7,
+   "asn_V": 2,
+   "construcciones_P01": 655473,
+   "poblacion_censo_2011": 1413115,
+   "poblacion_ghs_pop_2010": 1568169,
+   "asn_V_por_100k_construcciones": 0.31
+  },
+  {
+   "unidad": "Carabobo",
+   "estados": [
+    "Carabobo"
+   ],
+   "asn_R": 27,
+   "asn_V": 26,
+   "construcciones_P01": 751634,
+   "poblacion_censo_2011": 2245744,
+   "poblacion_ghs_pop_2010": 2236439,
+   "asn_V_por_100k_construcciones": 3.46
+  },
+  {
+   "unidad": "Cojedes",
+   "estados": [
+    "Cojedes"
+   ],
+   "asn_R": 1,
+   "asn_V": 1,
+   "construcciones_P01": 182422,
+   "poblacion_censo_2011": 323165,
+   "poblacion_ghs_pop_2010": 349903,
+   "asn_V_por_100k_construcciones": 0.55
+  },
+  {
+   "unidad": "Delta Amacuro",
+   "estados": [
+    "Delta Amacuro"
+   ],
+   "asn_R": 0,
+   "asn_V": 0,
+   "construcciones_P01": 77952,
+   "poblacion_censo_2011": 165525,
+   "poblacion_ghs_pop_2010": 167508,
+   "asn_V_por_100k_construcciones": 0.0
+  },
+  {
+   "unidad": "Dependencias Federales",
+   "estados": [
+    "Dependencias Federales"
+   ],
+   "asn_R": 0,
+   "asn_V": 0,
+   "construcciones_P01": 877,
+   "poblacion_censo_2011": 2155,
+   "poblacion_ghs_pop_2010": 6,
+   "asn_V_por_100k_construcciones": 0.0
+  },
+  {
+   "unidad": "Distrito Capital + Miranda",
+   "estados": [
+    "Distrito Capital",
+    "Miranda"
+   ],
+   "asn_R": 117,
+   "asn_V": 84,
+   "construcciones_P01": 983787,
+   "poblacion_censo_2011": 4619066,
+   "poblacion_ghs_pop_2010": 4883136,
+   "asn_V_por_100k_construcciones": 8.54
+  },
+  {
+   "unidad": "Falcón",
+   "estados": [
+    "Falcón"
+   ],
+   "asn_R": 5,
+   "asn_V": 5,
+   "construcciones_P01": 461739,
+   "poblacion_censo_2011": 902847,
+   "poblacion_ghs_pop_2010": 913103,
+   "asn_V_por_100k_construcciones": 1.08
+  },
+  {
+   "unidad": "Guárico",
+   "estados": [
+    "Guárico"
+   ],
+   "asn_R": 1,
+   "asn_V": 0,
+   "construcciones_P01": 388140,
+   "poblacion_censo_2011": 747739,
+   "poblacion_ghs_pop_2010": 744597,
+   "asn_V_por_100k_construcciones": 0.0
+  },
+  {
+   "unidad": "La Guaira",
+   "estados": [
+    "La Guaira"
+   ],
+   "asn_R": 1,
+   "asn_V": 1,
+   "construcciones_P01": 116964,
+   "poblacion_censo_2011": 352920,
+   "poblacion_ghs_pop_2010": 328664,
+   "asn_V_por_100k_construcciones": 0.85
+  },
+  {
+   "unidad": "Lara",
+   "estados": [
+    "Lara"
+   ],
+   "asn_R": 16,
+   "asn_V": 13,
+   "construcciones_P01": 824152,
+   "poblacion_censo_2011": 1774867,
+   "poblacion_ghs_pop_2010": 1854683,
+   "asn_V_por_100k_construcciones": 1.58
+  },
+  {
+   "unidad": "Monagas",
+   "estados": [
+    "Monagas"
+   ],
+   "asn_R": 5,
+   "asn_V": 5,
+   "construcciones_P01": 421995,
+   "poblacion_censo_2011": 905443,
+   "poblacion_ghs_pop_2010": 916717,
+   "asn_V_por_100k_construcciones": 1.18
+  },
+  {
+   "unidad": "Mérida",
+   "estados": [
+    "Mérida"
+   ],
+   "asn_R": 8,
+   "asn_V": 7,
+   "construcciones_P01": 329426,
+   "poblacion_censo_2011": 828592,
+   "poblacion_ghs_pop_2010": 814054,
+   "asn_V_por_100k_construcciones": 2.12
+  },
+  {
+   "unidad": "Nueva Esparta",
+   "estados": [
+    "Nueva Esparta"
+   ],
+   "asn_R": 2,
+   "asn_V": 2,
+   "construcciones_P01": 208846,
+   "poblacion_censo_2011": 491610,
+   "poblacion_ghs_pop_2010": 462193,
+   "asn_V_por_100k_construcciones": 0.96
+  },
+  {
+   "unidad": "Portuguesa",
+   "estados": [
+    "Portuguesa"
+   ],
+   "asn_R": 3,
+   "asn_V": 3,
+   "construcciones_P01": 448007,
+   "poblacion_censo_2011": 876496,
+   "poblacion_ghs_pop_2010": 900105,
+   "asn_V_por_100k_construcciones": 0.67
+  },
+  {
+   "unidad": "Sucre",
+   "estados": [
+    "Sucre"
+   ],
+   "asn_R": 4,
+   "asn_V": 2,
+   "construcciones_P01": 361627,
+   "poblacion_censo_2011": 896291,
+   "poblacion_ghs_pop_2010": 935724,
+   "asn_V_por_100k_construcciones": 0.55
+  },
+  {
+   "unidad": "Trujillo",
+   "estados": [
+    "Trujillo"
+   ],
+   "asn_R": 6,
+   "asn_V": 4,
+   "construcciones_P01": 335761,
+   "poblacion_censo_2011": 686367,
+   "poblacion_ghs_pop_2010": 722780,
+   "asn_V_por_100k_construcciones": 1.19
+  },
+  {
+   "unidad": "Táchira",
+   "estados": [
+    "Táchira"
+   ],
+   "asn_R": 10,
+   "asn_V": 6,
+   "construcciones_P01": 488959,
+   "poblacion_censo_2011": 1168908,
+   "poblacion_ghs_pop_2010": 1221694,
+   "asn_V_por_100k_construcciones": 1.23
+  },
+  {
+   "unidad": "Yaracuy",
+   "estados": [
+    "Yaracuy"
+   ],
+   "asn_R": 2,
+   "asn_V": 2,
+   "construcciones_P01": 279842,
+   "poblacion_censo_2011": 600852,
+   "poblacion_ghs_pop_2010": 635780,
+   "asn_V_por_100k_construcciones": 0.71
+  },
+  {
+   "unidad": "Zulia",
+   "estados": [
+    "Zulia"
+   ],
+   "asn_R": 36,
+   "asn_V": 26,
+   "construcciones_P01": 1554330,
+   "poblacion_censo_2011": 3704404,
+   "poblacion_ghs_pop_2010": 3754045,
+   "asn_V_por_100k_construcciones": 1.67
+  }
+ ],
+ "spearman": {
+  "V_vs_construcciones": {
+   "rho": 0.833,
+   "ic95": [
+    0.579,
+    0.959
+   ],
+   "n": 24
+  },
+  "V_vs_poblacion_censo_2011": {
+   "rho": 0.882,
+   "ic95": [
+    0.696,
+    0.979
+   ],
+   "n": 24
+  },
+  "V_vs_poblacion_ghs_pop_2010": {
+   "rho": 0.857,
+   "ic95": [
+    0.632,
+    0.971
+   ],
+   "n": 24
+  },
+  "R_vs_construcciones": {
+   "rho": 0.903,
+   "ic95": [
+    0.72,
+    0.976
+   ],
+   "n": 24
+  }
+ },
+ "concentracion_sede": {
+  "unidad_con_mas_V": "Distrito Capital + Miranda",
+  "pct_V_en_esa_unidad": 38.7,
+  "pct_V_en_top3": 62.7,
+  "unidades_sin_ninguna_red_visible": [
+   "Amazonas",
+   "Delta Amacuro",
+   "Dependencias Federales",
+   "Guárico"
+  ]
+ },
+ "fuente_api": "https://geopendatos.kaimindconsulting.com/api/v0/estados.json",
+ "N2_ciudades_p03": {
+  "fuente_api": "https://geopendatos.kaimindconsulting.com/api/v0/ciudades.json",
+  "estado": "amarillo: solo descriptivo; sede, no cobertura",
+  "ciudades": {
+   "maracaibo": {
+    "nombre": "Maracaibo",
+    "asn_R": 25,
+    "asn_V": 22,
+    "localidades": [
+     "MARACAIBO"
+    ]
+   },
+   "valencia": {
+    "nombre": "Valencia",
+    "asn_R": 23,
+    "asn_V": 22,
+    "localidades": [
+     "VALENCIA",
+     "TOCUYITO",
+     "GUACARA"
+    ]
+   },
+   "caracas-valle": {
+    "nombre": "Caracas (valle)",
+    "asn_R": 104,
+    "asn_V": 75,
+    "localidades": [
+     "CARACAS",
+     "CARAAS",
+     "CARACAR",
+     "CARACSAS",
+     "EL HATILLO"
+    ]
+   },
+   "maracay-turmero": {
+    "nombre": "Maracay-Turmero",
+    "asn_R": 12,
+    "asn_V": 6,
+    "localidades": [
+     "MARACAY",
+     "TURMERO",
+     "PALO NEGRO",
+     "CAGUA"
+    ]
+   },
+   "barquisimeto": {
+    "nombre": "Barquisimeto",
+    "asn_R": 12,
+    "asn_V": 10,
+    "localidades": [
+     "BARQUISIMETO",
+     "CABUDARE"
+    ]
+   },
+   "ciudad-guayana": {
+    "nombre": "Ciudad Guayana",
+    "asn_R": 2,
+    "asn_V": 2,
+    "localidades": [
+     "PUERTO ORDAZ",
+     "GUAYANA"
+    ]
+   },
+   "costa-oriental-del-lago": {
+    "nombre": "Costa Oriental del Lago",
+    "asn_R": 3,
+    "asn_V": 2,
+    "localidades": [
+     "CABIMAS",
+     "OJEDA"
+    ]
+   },
+   "barcelona-puerto-la-cruz": {
+    "nombre": "Barcelona-Puerto La Cruz",
+    "asn_R": 4,
+    "asn_V": 4,
+    "localidades": [
+     "BARCELONA",
+     "PUERTO LA CRUZ"
+    ]
+   },
+   "maturin": {
+    "nombre": "Maturín",
+    "asn_R": 4,
+    "asn_V": 4,
+    "localidades": [
+     "MATURIN"
+    ]
+   },
+   "margarita": {
+    "nombre": "Margarita",
+    "asn_R": 2,
+    "asn_V": 2,
+    "localidades": [
+     "PORLAMAR",
+     "LA ASUNCION"
+    ]
+   },
+   "caracas-metropolitana": {
+    "nombre": "Caracas metropolitana",
+    "asn_R": 111,
+    "asn_V": 81,
+    "localidades": [
+     "CARACAS",
+     "CARAAS",
+     "CARACAR",
+     "CARACSAS",
+     "EL HATILLO",
+     "GUARENAS",
+     "GUATIRE",
+     "SAN ANTONIO DE LOS ALTOS",
+     "SAN ANTONIO DE LOS ATOS",
+     "MAIQUETIA"
+    ]
+   }
+  }
+ }
+}

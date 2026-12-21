@@ -1,0 +1,39 @@
+{
+  "id": "redes_visibles_por_100k_construcciones",
+  "publicacion": "P05",
+  "nombre": {
+    "es": "Redes visibles por cada 100 mil construcciones",
+    "en": "Visible networks per 100,000 structures"
+  },
+  "valor": 2.0,
+  "rango": [
+    2.0,
+    2.01
+  ],
+  "unidad": "ASN",
+  "escala": null,
+  "periodo": "corte: 1 de diciembre de 2026",
+  "estado": "verificada",
+  "nota": {
+    "es": "Es contexto, no un indicador de cobertura.",
+    "en": "Context, not a coverage indicator."
+  },
+  "fuentes": [
+    "RIPE NCC RIS, volcados MRT de 5 colectores (rrc00, rrc15, rrc16, rrc24, rrc25)",
+    "RouteViews, volcados MRT de 5 colectores (route-views2, route-views3, route-views.saopaulo, route-views.peru, route-views.flix)",
+    "Construcciones por estado de P01, leídas de esta misma API (estados.json, indicadores.json)"
+  ],
+  "metodo": {
+    "es": "Redes visibles divididas por las construcciones de P01 (leídas de esta API).",
+    "en": "Visible networks divided by P01 structures (read from this API)."
+  },
+  "pruebas": [
+    "V con las construcciones de P01 (leídas de nuestra API)"
+  ],
+  "licencia": "odbl",
+  "origen": [
+    "p05-redes/output/p05_cifras.json#cifras.redes_visibles_por_100k_construcciones",
+    "p05-redes/output/p05_visibilidad.json#N1_por_100k_construcciones"
+  ],
+  "documentacion": "https://github.com/Kaimind-Technologies/venezuela-datos-abiertos/tree/main/p05-redes"
+}
